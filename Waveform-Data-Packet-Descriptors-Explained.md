@@ -1,6 +1,6 @@
-# Waveform Data Storage
-The wording for the LAS full waveform fields can be confusing and resulted in variable interpretations. This page attempts to add more clarity with some examples and imagery.
+The wording for the LAS full waveform fields can be confusing and historically has resulted in variable interpretations. This page attempts to add more clarity with some examples and imagery.
 
+# Waveform Data Storage
 Full waveform (FWF) data in a LAS file has three relevant sources:
 1. The **Waveform Packet Descriptor** stored in a VLR in the LAS header – This section describes _how the FWF data is stored_ in the raw Waveform Data Packet (WDP), providing details like how many samples are in each packet, the temporal resolution (in picoseconds) of each sample, and the gain/offset values to convert raw values into numbers. 
 1. The **Point Data Record** of a particular point – The FWF-related Point Data Record Formats (PDRFs) contain fields that (a) describe the pulse vector from which a point was derived and (b) the location of that point's return on the pulse's FWF data. These attributes make it possible to translate a particular WDP sample into 3D space.
