@@ -23,7 +23,7 @@ The delta vectors of all returns of one pulse remain constant if the laser light
 A few implications that may not be immediately obvious:
 1. All three return points reference the same WDP because they are all from the same pulse.
 1. The delta vector points **toward the origin**, not toward the returns. Thus, for airborne applications the "dz" will almost always be a positive value.
-1. The FWF parametric equations are defined relative to an arbitrary Start Point "S" that probably does not correspond to one of the returns. The location of "S" can be derived from of the three return points' Return Point Location and the FWF parametric equation. All three returns should give approximately the same XYZ coordinates for "S".
+1. The FWF parametric equations are defined relative to an arbitrary Start Point "S", which is not necessarily one of the digitized returns. The location of "S" can be derived from of the three return points' Return Point Location and the FWF parametric equation. All three returns should give approximately the same XYZ coordinates for "S".
 
 # Refracted Pulses
 In a bathymetric survey the laser beam may get refracted when it hits the water surface and change both direction and speed. By storing changes in the delta vector with each return it is possible to store the result of a refraction calculation to the LAS file as illustrated here (**Figure 2**): 
