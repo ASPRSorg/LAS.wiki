@@ -12,18 +12,18 @@ When interpreting the spatial location of a particular sample in the WDP, one mu
 2. P<sub>y</sub> = Y<sub>start</sub> + t * dy
 3. P<sub>z</sub> = Z<sub>start</sub> + t * dz
 
-The delta unit vector "<dx, dy, dz>" provides a means to compute the position "P<sub>xyz</sub>" at a certain time "t".
+The delta unit vector "<dx, dy, dz>" provides a means to compute the position "P<sub>xyz</sub>" at a certain time "t" in picoseconds. The units of "dz, dy, and dz" should be the same spatial unit as the return's xyz coordinates, per picosecond.
 
 For the sake of minimizing storage space, multiple returns from a given pulse can reference the same WDP. It is also possible to store a separate digitized waveform for each return, either by storing the exact same WDP multiple times or by storing only the section of the digitized waveform that is relevant for the corresponding return.
 
 # Standard Straight-Line Pulses
-The delta vectors of all returns of one pulse remain constant if the laser light travels a straight line which is a valid assumption for most topographic surveys. This illustration (**Figure 1**) gives a simple example of how three different returns of a laser pulse relate to their digitized waveform:
+The delta vectors of all returns of one pulse remain constant if the laser light travels a straight line, which is a valid assumption for most topographic surveys. This illustration (**Figure 1**) gives a simple example of how three different returns of a laser pulse relate to their digitized waveform:
 ![Figure_1](https://github.com/ASPRSorg/LAS/blob/issue-9/wiki/LAS_FWF_illustration_constant.png)
 
-A few implications that probably are not immediately obvious:
+A few implications that may not be immediately obvious:
 1. All three return points reference the same WDP because they are all from the same pulse.
 1. The delta vector points **toward the origin**, not toward the returns. Thus, for airborne applications the "dz" will almost always be a positive value.
-1. The FWF parametric equations are defined relative to an arbitrary Start Point "S" that probably does not correspond to one of the returns. The location of "S" can be derived from of the three return points' `Return Point Location` and the FWF parametric equation. All three returns should give approximately the same XYZ coordinates for "S".
+1. The FWF parametric equations are defined relative to an arbitrary Start Point "S" that probably does not correspond to one of the returns. The location of "S" can be derived from of the three return points' Return Point Location and the FWF parametric equation. All three returns should give approximately the same XYZ coordinates for "S".
 
 # Refracted Pulses
 In a bathymetric survey the laser beam may get refracted when it hits the water surface and change both direction and speed. By storing changes in the delta vector with each return it is possible to store the result of a refraction calculation to the LAS file as illustrated here (**Figure 2**): 
