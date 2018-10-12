@@ -1,3 +1,4 @@
+# DRAFT
 The ExtraBytes VLR (added in LAS 1.4, section 4.3) provides a mechanism by which LAS users and producers can incorporate additional point attributes beyond what is written in the LAS specification.
 
 As individual attributes receive widespread use and recognition, they can be standardized in this registry to ensure uniformity in representation and meaning across multiple datasets. This in turn increases the value of the attribute itself and the point clouds or procedures that rely on the attributes.
@@ -10,6 +11,12 @@ Have a standard ExtraByte you'd like to add? Create an issue on the GitHub inter
      For a better editing experience, copy this table
      into a text editor like Notepad++ and edit there.
 -->
+
+# DRAFT Standard ExtraByte Definitions
+
+These definitions are currently _**draft**_ and not yet finalized. See [Issue 37](https://github.com/ASPRSorg/LAS/issues/37) and [Issue 60](https://github.com/ASPRSorg/LAS/issues/60) to contribute your insight into the discussion.
+
+The standard ExtraBytes are defined in the table below. Detailed descriptions are provided in the sections following.
 
 | Attribute                           | Units#           | ID  | Size* | data_type*    | Formal Name*                     | nodata* | min$    | max$   | scale* | offset* | Description^                     |
 | ----------------------------------- | ---------------- | --- | ----- | ------------- | -------------------------------- | ------- | ------- | ------ | ------ | ------- | -------------------------------- |
