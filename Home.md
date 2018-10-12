@@ -6,6 +6,6 @@ Explanatory sections:
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
 
 Public registries:
-* [Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
+* (DRAFT)[Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
 
 The [LWG Team](https://github.com/orgs/ASPRSorg/teams/lwg) will add more content to this wiki as it comes.
