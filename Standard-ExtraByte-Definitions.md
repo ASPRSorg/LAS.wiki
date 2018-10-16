@@ -1,9 +1,12 @@
-# DRAFT
-The ExtraBytes VLR (added in LAS 1.4, section 4.3) provides a mechanism by which LAS users and producers can incorporate additional point attributes beyond what is written in the LAS specification.
+# !!!DRAFT!!!
 
-As individual attributes receive widespread use and recognition, they can be standardized in this registry to ensure uniformity in representation and meaning across multiple datasets. This in turn increases the value of the attribute itself and the point clouds or procedures that rely on the attributes.
+(Use with caution. This document is still in draft format. Please reference [Issue 37](https://github.com/ASPRSorg/LAS/issues/37) and related for discussion.)
 
-By not including this registry in the specification itself, we hope to convey that this standard is a recommendation, not a requirement. However, we would encourage data producers to adhere to these standards whenever possible to increase the value of their datasets. 
+A point has "extra bytes" when the Point Data Record Length in the LAS header is set to a larger value than the minimum required by the Point Data Record Format. LAS 1.4 has introduced a new VLR that describes the meaning of these "extra bytes" with one descriptor per attribute. This structure has contained one Reserved field that had to be set to zero in the past, but as of Revision RXX can be assigned a number enumerated in this registry.
+
+Adding Standard ExtraBytes to this registry makes it easier to write, read, and exploit these optional point attributes across different software packages and applications. 
+
+By not including this registry in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes. Users are permitted to deviate from this standard; _however_, any ExtraBytes not adhering to this standard must set the ID code to zero.
 
 Have a standard ExtraByte you'd like to add? Create an issue on the GitHub interface and we'll talk about it!
 
