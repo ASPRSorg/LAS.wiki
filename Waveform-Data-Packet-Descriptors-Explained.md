@@ -38,6 +38,6 @@ In this case the traversal of the digitized waveform needs to be done in segment
 * use the delta vector of the last return to traverse from the last return to the second-to-last return or in reverse to the end of the digitized waveform.
 
 # Conclusion
-That concludes the explanation of the FWF data. Need to know more? Want something like this on another topic? [Submit an issue!](https://github.com/ASPRSorg/LAS/issues)
+That concludes the explanation of the FWF data.
 
 Credit for the imagery goes to Martin Isenberg (@rapidlasso).
