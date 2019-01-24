@@ -1,4 +1,4 @@
-LAS GUIDs as encoded in the four ProjectID fields of the LAS header are intended to follow Microsoft-style 4-2-2-2-6 UUIDs ([described here](https://en.wikipedia.org/wiki/Universally_unique_identifier#Encoding)) with one 4-byte unsigned integer, followed by three 2-byte unsigned integers, followed by one 6-byte unsigned integer. The first three integers are customarily encoded in Little-Endian format, while the last two integers are encoded in Big-Endian format as follows:
+LAS GUIDs as encoded in the four ProjectID fields of the LAS header are intended to follow Microsoft-style 4-2-2-2-6 UUIDs with one 4-byte unsigned integer, followed by three 2-byte unsigned integers, followed by one 6-byte unsigned integer. The first three integers are customarily encoded in Little-Endian format, while the last two integers are encoded in Big-Endian format as follows:
 
 ```
 4u-2u-2u-2u-6u
@@ -12,7 +12,9 @@ LAS data types:   U32 - U16 - U16 - CC - CCCCCC
 LAS Project ID: | p1  | p2  | p3  |     p4     |
 ```
 
-It is customary to display GUIDs in hexadecimal format, with two characters for each byte. The following presents several representations of the same GUID using different interpretations of the LAS Project ID:
+## GUID/UUID Representations
+
+It is customary to represent GUIDs as a string in hexadecimal format, with two characters for each byte. The following presents several representations of the same GUID using different interpretations of the LAS Project ID raw data:
 
 ```
 GUID (hex representation):     00112233-4455-6677-8899-AABBCCDDEEFF
@@ -25,11 +27,21 @@ LAS Project ID (binary):       [00110011 00100010 00010001 00000000]
                                [10001000 10011001 10101010 10111011 11001100 11011101 11101110 11111111]
 ```
 
-Because the fourth ProjectID field is an `unsigned char` array, some users have chosen to manipulate the GUID such that it spells out a word relevant to the project when interpreted against the standard ASCII table. For example:
+## ProjectID4 as a String?
+
+Because the fourth ProjectID field is an `unsigned char` array, some users have elected to manipulate the GUID such that it spells out a word relevant to the project when interpreted against the standard ASCII table. For example:
 
 ```
 GUID (hex):                    F794F8A4-A23E-421E-794D-725031306A6F
 LAS Project ID (interpreted):  4153735332-41534-16926-MyProj01
 ```
 
-Note that ASCII values 128 and above, which usually comprise accented letters, do not have a globally standard representation and will vary widely based on your region.
+Note that ASCII values 128 and above, which usually comprise accented letters (e.g., "ü"), do not have a globally standard representation and will vary widely based on your region.
+
+***
+
+Following these recommendations is not required for a compliant LAS file because Project ID values are primarily for your own internal use. Hopefully, though, this gives you some ideas for your own implementations.
+
+Read more here:
+* Microsoft blog: https://blogs.msdn.microsoft.com/openspecification/2013/10/08/guids-and-endianness-endi-an-ne-ssinguid-or-idne-na-en-ssinguid/
+* Wikipedia: https://en.wikipedia.org/wiki/Universally_unique_identifier#Encoding
