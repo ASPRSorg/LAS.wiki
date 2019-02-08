@@ -18,7 +18,7 @@ For the sake of minimizing storage space, multiple returns from a given pulse ca
 
 # Standard Straight-Line Pulses
 The delta vectors of all returns of one pulse remain constant if the laser light travels a straight line, which is a valid assumption for most topographic surveys. This illustration (**Figure 1**) gives a simple example of how three different returns of a laser pulse relate to their digitized waveform:
-![Figure_1](https://github.com/ASPRSorg/LAS/blob/issue-9/wiki/LAS_FWF_illustration_constant.png)
+![Figure_1](https://github.com/ASPRSorg/LAS/blob/draft-R14/wiki/LAS_FWF_illustration_constant.png)
 
 A few implications that may not be immediately obvious:
 1. All three return points reference the same WDP because they are all from the same pulse.
@@ -28,7 +28,7 @@ A few implications that may not be immediately obvious:
 
 # Refracted Pulses
 In a bathymetric survey the laser beam may get refracted when it hits the water surface and change both direction and speed. By storing changes in the delta vector with each return it is possible to store the result of a refraction calculation to the LAS file as illustrated here (**Figure 2**): 
-![Figure_2](https://github.com/ASPRSorg/LAS/blob/issue-9/wiki/LAS_FWF_illustration_refracted.png)
+![Figure_2](https://github.com/ASPRSorg/LAS/blob/draft-R14/wiki/LAS_FWF_illustration_refracted.png)
 
 In this case the traversal of the digitized waveform needs to be done in segments:
 * use the delta vector of the first return to traverse from the first return to the the start of the digitized waveform,
