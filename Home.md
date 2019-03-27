@@ -2,6 +2,8 @@ Welcome to the LAS wiki!
 
 This wiki will be used to document detailed discussion that hopefully sheds more light on specific issues than is appropriate for a technical specification. It also provides a central location for public registries that improve collaboration, coordination, and data re-use.
 
+[Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
+
 Explanatory sections:
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
 * [LAS Project ID Encoding](https://github.com/ASPRSorg/LAS/wiki/LAS-ProjectID-Encoding-and-Representation)
