@@ -1,6 +1,6 @@
-## Get Involved
-At minimum, you can [sign up](https://goo.gl/forms/ltoX0XjiQJyy0YxK2) to passively
-receive email updates when new revisions are released.
+At minimum, you can request to passively receive email updates when new revisions
+are released by [signing up here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2) or
+sending an email to las@asprs.org.
 
 If you'd like to actively contribute or receive more frequent updates, you must
 first [sign up](https://github.com/join) for a GitHub account.
