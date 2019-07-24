@@ -1,3 +1,5 @@
+Want to join? Sign up [here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)!
+
 Last updated: March 27, 2019
 
 | Name                | Email Address                       | Affiliation            | LWG Status               | GitHub User    |
