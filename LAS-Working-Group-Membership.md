@@ -1,6 +1,6 @@
 Want to join? Sign up [here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)!
 
-Last updated: March 27, 2019
+Last updated: July 29, 2019
 
 | Name                | Email Address                       | Affiliation            | LWG Status               | GitHub User    |
 |---------------------|-------------------------------------|------------------------|--------------------------|----------------|
@@ -21,3 +21,4 @@ Last updated: March 27, 2019
 | Paul Manley         | pvm88b@mst.edu                      | Missourri Univ. of S&T | Member                   | manleypv       |
 | Dave Pevreal        | dpevreal@euclideon.com              | Euclideon              | Member                   | dpev           |
 | Gretchen Imahori    | Gretchen.Imahori@noaa.gov           | NOAA                   | Member                   | gimahori       |
+| Jim Kaufmann        | jkaufmann@usgs.gov                  | USGS                   | Member                   | JEKaufmann     |
