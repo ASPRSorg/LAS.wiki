@@ -5,6 +5,7 @@ This wiki will be used to document detailed discussion that hopefully sheds more
 Admin links:
 * [Get Involved!](https://github.com/ASPRSorg/LAS/wiki/Get-Involved)
 * [Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
+* [How to Embed Wiki Images](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2)
 
 LAS Specification supplemental sections:
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
