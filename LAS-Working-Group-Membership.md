@@ -1,9 +1,11 @@
 Want to join? Sign up [here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)!
 
-Last updated: November 22, 2019
+Last updated: May 21, 2020
 
 | Name                | Email Address                       | Affiliation            | LWG Status               | GitHub User    |
 |---------------------|-------------------------------------|------------------------|--------------------------|----------------|
+| Current LWG Chair   | las@asprs.org                       | ASPRS                  |                          |                |
+|                     |                                     |                        |                          |                |
 | Evon Silvia         | esilvia@quantumspatial.com          | Quantum Spatial        | Maintainer, LWG Chair    | esilvia        |
 | Amar Nayegandhi     | anayegandhi@dewberry.com            | Dewberry               | Member, LD Dir.          | anayegandhi    |
 | Josh Nimetz         | jnimetz@usgs.gov                    | USGS                   | Member, LD Asst. Dir.    | jdnimetz       |
