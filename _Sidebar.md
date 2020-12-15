@@ -3,7 +3,7 @@
   * [Get Involved](https://github.com/ASPRSorg/LAS/wiki/Get-Involved)
   * [Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
   * [Wiki Editing Tips](https://github.com/ASPRSorg/LAS/wiki/Wiki-Editing-Tips)
-* LAS Specification supplemental sections:
+* LAS Supplemental Sections:
   * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
   * [LAS Project ID Encoding](https://github.com/ASPRSorg/LAS/wiki/LAS-ProjectID-Encoding-and-Representation)
 * Public Registries:
