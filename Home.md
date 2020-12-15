@@ -1,16 +1,16 @@
 Welcome to the LAS wiki!
 
-This wiki will be used to document detailed discussion that hopefully sheds more light on specific issues than is appropriate for a technical specification. It also provides a central location for public registries that improve collaboration, coordination, and data re-use.
-
-Admin links:
-* [Get Involved!](https://github.com/ASPRSorg/LAS/wiki/Get-Involved)
-* [Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
-* [Wiki Editing Tips](https://github.com/ASPRSorg/LAS/wiki/Wiki-Editing-Tips)
+This wiki will be used to supplement the official specification with explanatory or clarifying sections in more detail than is appropriate for a technical specification. It also provides a central location for public registries that improve collaboration, coordination, and data re-use that can be updated without a formal modification of the specification.
 
 Non-GitHub LWG Pages:
 * [Official ASPRS LAS Page](https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities)
 * [LAS VLR Key Request Form](https://www.asprs.org/Misc/LAS-Key-Request-Form.html)
 * [LAS VLR Key List](https://www.asprs.org/misc/las-key-list.html)
+
+Admin links:
+* [Get Involved!](https://github.com/ASPRSorg/LAS/wiki/Get-Involved)
+* [Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
+* [Wiki Editing Tips](https://github.com/ASPRSorg/LAS/wiki/Wiki-Editing-Tips)
 
 LAS Specification supplemental sections:
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
