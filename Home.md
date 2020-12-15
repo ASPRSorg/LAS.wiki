@@ -6,6 +6,9 @@ Admin links:
 * [Get Involved!](https://github.com/ASPRSorg/LAS/wiki/Get-Involved)
 * [Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
 * [Wiki Editing Tips](https://github.com/ASPRSorg/LAS/wiki/Wiki-Editing-Tips)
+
+Non-GitHub LWG Pages:
+* [Official ASPRS LAS Page](https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities)
 * [LAS VLR Key Request Form](https://www.asprs.org/Misc/LAS-Key-Request-Form.html)
 * [LAS VLR Key List](https://www.asprs.org/misc/las-key-list.html)
 
@@ -15,6 +18,6 @@ LAS Specification supplemental sections:
 
 Public registries:
 * (DRAFT)[Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
-* (DRAFT)[Standard System Identifiers]
+* (DRAFT)[Standard System Identifiers](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers)
 
 The LAS Working Group (las@asprs.org) will add more content to this wiki as it comes.
