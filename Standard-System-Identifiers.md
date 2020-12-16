@@ -1,3 +1,288 @@
-# !!!DRAFT!!!
+# DRAFT!!!!!
 
-(Use with caution. This document is still in draft format. Please reference [Issue 54](https://github.com/ASPRSorg/LAS/issues/54) and related for discussion.)
+(12/15/2020: This document is under construction and should be completed by the end of the week. This tag will be removed when it is complete.)
+
+## Intro
+
+The LAS 1.0 specification assumed that LAS files are exclusively generated as a result of collection by a hardware sensor. Subsequent versions recognize that files often result from extraction, merging, or modifying existing data files.
+
+The LAS 1.4 specification provides generalized guidance of utilizing the System Identifier (aka SystemID) as a means to encode the sensor model(s) or processing step used to produce the LAS. This is a valid approach, of course, and used widely.
+
+However, for a user desiring to encode the sensor model(s) used to collect a dataset, the specification is intentionally vague on multiple topics:
+
+1. Spelling and punctuation of sensor model is open-ended and will result in differences between vendors, even for an identical sensor model.
+2. It is unclear can how to encode the SystemID for a LAS composed of data from multiple sensors.
+3. As many as four or five different sensor models could contribute to a single LAS file in overlapping areas, while the SystemID is constrained to only 32 characters. Full-text model descriptions would not be possible in such a case.
+
+Thus, an abbreviated encoding method appears to be necessary.
+
+## The Approach
+
+This wiki proposes a standardized encoding method of most known sensor models and platforms commonly used to collect point cloud data in the LAS format. Under this scheme the SystemID is a **space-delimited list** of up to five **five-character codes**.
+
+* The first character of each code describes the [collection platform](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#platform-prefix-table), such as a fixed-wing aircraft or tripod setup.
+* The other four characters of each code match a [specific sensor model](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#system-code-table). If the specific model is not available, then the most specific applicable generic code may be used.
+
+In this way the SystemID of a LAS file can succinctly encode up to five different sensors with their collection platform.
+
+For more information about the approach, review the discussion in [Issue 54](https://github.com/ASPRSorg/LAS/issues/54).
+
+## Platform Prefix Table
+
+This table presents the meaning of the first character of each five-character SystemID code. For example, the code "RRX1L" would designate a Riegl VUX-1LR mounted in a helicopter, while the nearly-identical code "URX1L" would designate a Riegl VUX-1LR mounted on a UAS quadcopter. In this way the same sensor model can be encoded based on the context of its use, which can have a significant impact on the interpretation of its data.
+
+New codes can be added at any time by contacting the LAS Working Group at las@asprs.org or by creating a new [Issue](https://github.com/ASPRSorg/LAS/issues).
+
+<!-- Editor's note: Edits should be made in the original Excel file, which is designed to highlight and therefore prevent duplicates. See the Wiki Editor Tips for how to upload a new XLSX file. Then, I find it easiest to copy tables from excel and paste into https://tableconvert.com for converting to Markdown. This table has to be HTML formatting for nice spanning columns, but the next table supports Markdown formatting, which is easier. -->
+
+<table>
+    <tr>
+        <td><b><u>Platform</u></b></td>
+        <td><b><u>Code</u></b></td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center"><b>Airborne</b></td>
+    </tr>
+    <tr>
+        <td>Crewed Fixed-Wing</td>
+        <td>A</td>
+    </tr>
+    <tr>
+        <td>Crewed Helicopter / Rotary</td>
+        <td>R</td>
+    </tr>
+    <tr>
+        <td>UAS / UAV / Drone – Copter</td>
+        <td>U</td>
+    </tr>
+    <tr>
+        <td>UAS / UAV / Drone – Fixed-Wing</td>
+        <td>D</td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center"><b>Mobile</b></td>
+    </tr>
+    <tr>
+        <td>Crewed Truck / Van / Vehicle</td>
+        <td>M</td>
+    </tr>
+    <tr>
+        <td>Crewed Watercraft</td>
+        <td>W</td>
+    </tr>
+    <tr>
+        <td>Remote Watercraft</td>
+        <td>B</td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center"><b>Terrestrial</b></td>
+    </tr>
+    <tr>
+        <td>Static / Tripod</td>
+        <td>T</td>
+    </tr>
+    <tr>
+        <td>Kinematic / Handheld / Backpack</td>
+        <td>H</td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center"><b>Other</b></td>
+    </tr>
+    <tr>
+        <td>Spaceborne / Satellite</td>
+        <td>S</td>
+    </tr>
+</table>
+
+## System Code Table
+
+<!-- Editor's note: see previous note for advice on editing this table -->
+
+
+| Brand               | Model                             | Code |
+|---------------------|-----------------------------------|------|
+| Riegl               | VQ\-820\-G                        | R820 |
+|                     | VQ\-880\-G                        | R881 |
+|                     | VQ\-880\-GH                       | R88H |
+|                     | VQ\-880\-G\-II                    | R882 |
+|                     | VQ\-840\-G                        | R840 |
+|                     |                                   |      |
+|                     | VZ\-200                           | RT20 |
+|                     | VZ\-400                           | RT40 |
+|                     | VZ\-400i                          | RT41 |
+|                     | VZ\-1000                          | RTA0 |
+|                     | VZ\-2000                          | RTB0 |
+|                     | VZ\-2000i                         | RTB1 |
+|                     | VZ\-4000                          | RTD0 |
+|                     | VZ\-6000                          | RTF0 |
+|                     |                                   |      |
+|                     | VQ\-1560                          | R156 |
+|                     | VQ\-1560i                         | R15I |
+|                     | VQ\-1560ii                        | R15J |
+|                     | VQ\-1560i\-DW                     | R15D |
+|                     | VQ\-780i                          | R78I |
+|                     | VQ\-780ii                         | R78J |
+|                     | VQ\-480ii                         | R482 |
+|                     | VQ\-580ii                         | R582 |
+|                     |                                   |      |
+|                     | VUX\-240                          | RX2H |
+|                     | VUX\-1UAV                         | RX1U |
+|                     | VUX\-1LR                          | RX1L |
+|                     | VUX\-1HA                          | RX1A |
+|                     | miniVUX\-1UAV                     | RmX1 |
+|                     | miniVUX\-1DL                      | RmX2 |
+|                     |                                   |      |
+|                     | BathyCopter                       | RBC1 |
+|                     |                                   |      |
+|                     | VMX\-2HA                          | RM2A |
+|                     | VMQ\-1HA                          | RMQA |
+|                     |                                   |      |
+|                     | Generic Riegl                     | R000 |
+|                     |                                   |      |
+| Leica               | ALS50                             | LA50 |
+|                     | ALS60                             | LA60 |
+|                     | ALS70                             | LA70 |
+|                     | ALS70 SP1                         | LA71 |
+|                     | ALS70 SP2                         | LA72 |
+|                     | ALS70 SP3                         | LA73 |
+|                     | ALS80                             | LA80 |
+|                     | TerrainMapper                     | LTM1 |
+|                     |                                   |      |
+|                     | Chiroptera                        | LCH1 |
+|                     | Chiroptera 4X                     | LCH2 |
+|                     | HawkEye                           | LHE1 |
+|                     | HawkEye 4X                        | LHE2 |
+|                     |                                   |      |
+|                     | SPL100                            | LSP1 |
+|                     |                                   |      |
+|                     | ScanStation                       | LSS1 |
+|                     | ScanStation 2                     | LSS2 |
+|                     | ScanStation P20                   | LSP2 |
+|                     | ScanStation P30                   | LSP3 |
+|                     | ScanStation P40                   | LSP4 |
+|                     | ScanStation P50                   | LSP5 |
+|                     | BLK360                            | LBK1 |
+|                     | RTC360                            | LRT1 |
+|                     |                                   |      |
+|                     | Pegasus                           | LPG1 |
+|                     | Pegasus Two                       | LPG2 |
+|                     | Pegasus Backpack                  | LPB1 |
+|                     | Pegasus Stream                    | LPS1 |
+|                     |                                   |      |
+|                     | ADS100                            | LAD1 |
+|                     | DMCIII                            | LDM3 |
+|                     | RCD30                             | LRC3 |
+|                     |                                   |      |
+|                     | Generic Leica                     | L000 |
+|                     |                                   |      |
+| Teledyne Optech     | Orion C                           | OOC1 |
+|                     | Orion M                           | OOM1 |
+|                     | Orion H                           | OOH1 |
+|                     | Galaxy                            | OGL1 |
+|                     | Eclipse                           | OEC1 |
+|                     |                                   |      |
+|                     | Titan                             | OTT1 |
+|                     |                                   |      |
+|                     | Pegasus HA500                     | OPA5 |
+|                     | Pegasus HD500                     | OPD5 |
+|                     |                                   |      |
+|                     | CZMIL                             | OCZ1 |
+|                     | CZMIL Nova                        | OCZ2 |
+|                     |                                   |      |
+|                     | CS\-6500                          | OC65 |
+|                     | CS\-10000                         | OCA0 |
+|                     |                                   |      |
+|                     | Generic Optech                    | O000 |
+|                     |                                   |      |
+| Ultracam            | Eagle                             | UE10 |
+|                     | Eagle Mark 2                      | UE20 |
+|                     | Eagle Mark 3                      | UE30 |
+|                     | Falcon                            | UF10 |
+|                     | Falcon Mark 2                     | UF20 |
+|                     | Osprey                            | UO10 |
+|                     | Osprey Mark 2                     | UO20 |
+|                     | Osprey Mark 3                     | UO30 |
+|                     | Osprey Mark 3 Premium             | UO31 |
+|                     | Condor                            | UC10 |
+|                     |                                   |      |
+|                     | Generic Ultracam                  | U000 |
+|                     |                                   |      |
+| Velodyne            | Puck VLP\-16                      | VP01 |
+|                     | Puck Hi\-Res                      | VPH1 |
+|                     | Puck LITE                         | VPL1 |
+|                     | Ultra Puck                        | VUP1 |
+|                     |                                   |      |
+|                     | Generic Velodyne                  | V000 |
+|                     |                                   |      |
+| Sony RGB            | Alpha a7                          | SA70 |
+|                     | Alpha a7ii                        | SA72 |
+|                     | Alpha a7iii                       | SA73 |
+|                     | A7r                               | SA7R |
+|                     |                                   |      |
+|                     | Generic Sony                      | S000 |
+|                     |                                   |      |
+| DJI                 | Zenmuse Z3                        | DZ30 |
+|                     | Zenmuse X5                        | DX50 |
+|                     | Zenmuse X5R                       | DX51 |
+|                     | Zenmuse Z30                       | DZ31 |
+|                     | Zenmuse X4S                       | DX40 |
+|                     | Zenmuse X5S                       | DZ52 |
+|                     | Zenmuse X7                        | DX70 |
+|                     | Zenmuse XT \(thermal\)            | DXT1 |
+|                     | Zenmuse XT2 \(thermal\)           | DXT2 |
+|                     |                                   |      |
+|                     | Generic DJI                       | D000 |
+|                     |                                   |      |
+| MicaSense Multispec | Altum                             | MA10 |
+|                     | RedEdge                           | MR20 |
+|                     | RedEdge\-MX                       | MR30 |
+|                     | RedEdge Dual Camera               | MR40 |
+|                     |                                   |      |
+|                     | Generic MicaSense                 | M000 |
+|                     |                                   |      |
+| Parrot Multispec    | Sequoia                           | PS10 |
+|                     | Sequoia\+                         | PS20 |
+|                     |                                   |      |
+|                     | Generic Parrot                    | P000 |
+|                     |                                   |      |
+| BaySpec             | OCI\-F Hyperspec                  | BS10 |
+|                     | GoldenEye Snapshot Hyperspec      | BS20 |
+|                     | OCI\-M\+ Hyperspec                | BS30 |
+|                     | OCI UAV Hyperspec                 | BS40 |
+|                     | OCI\-OEM Ultra\-compact Hyperspec | BS50 |
+|                     | OCI\-D Hyperspec                  | BS60 |
+|                     |                                   |      |
+|                     | Generic Bayspec                   | BS00 |
+|                     |                                   |      |
+| Headwall            | Micro\-Hyperspec                  | HM10 |
+|                     | Nano\-Hyperspec                   | HN10 |
+|                     | Co\-Aligned VNIR\-SWIR Hyperspec  | HC10 |
+|                     |                                   |      |
+|                     | Generic Headwall                  | H000 |
+|                     |                                   |      |
+| Norbit              | iWBMS STX Multibeam               | MB01 |
+| Teledyne Reson      | SeaBat T20\-P Multibeam           | MB02 |
+| Ross Laboratories   | 875\-X Sonar Sweep System         | SR01 |
+|                     |                                   |      |
+| Pure Generic        | Any TOF lidar                     | 000L |
+|                     | Any phased lidar                  | 000F |
+|                     | Any photon counting lidar         | 000P |
+|                     | Any 3\-band camera                | 000C |
+|                     | Any multiband camera              | 000D |
+|                     | Any multibeam sonar               | MB00 |
+|                     | Any singlebeam sonar              | SB00 |
+|                     |                                   |      |
+|                     |                                   |      |
+|                     | Unknown                           | 0000 |
+
+
+## Examples
+
+
+
+## Downloads
+
+The SystemID tables are also available in other formats for easier integration into your software package.
+
+* XLSX (note that there's two tabs)
+* CSV: PlatformID | ModelID
