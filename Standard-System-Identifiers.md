@@ -175,6 +175,11 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 |                     |                                   |      |
 |                     | Generic Leica                     | L000 |
 |                     |                                   |      |
+| Harris Corporation  | GML1                              | HG01 |
+|                     | GML2                              | HG02 |
+|                     |                                   |      |
+| Fugro               | RAMMS                             | FR01 |
+|                     |                                   |      |
 | Teledyne Optech     | Orion C                           | OOC1 |
 |                     | Orion M                           | OOM1 |
 |                     | Orion H                           | OOH1 |
@@ -193,11 +198,6 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 |                     | CS\-10000                         | OCA0 |
 |                     |                                   |      |
 |                     | Generic Optech                    | O000 |
-|                     |                                   |      |
-| Harris Corporation  | GML1                              | HG01 |
-|                     | GML2                              | HG02 |
-|                     |                                   |      |
-| Fugro               | RAMMS                             | FR01 |
 |                     |                                   |      |
 | Ultracam            | Eagle                             | UE10 |
 |                     | Eagle Mark 2                      | UE20 |
