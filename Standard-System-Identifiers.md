@@ -284,5 +284,5 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 
 The SystemID tables are also available in other formats for easier integration into your software package.
 
-* XLSX (note that there's two tabs)
-* CSV: PlatformID | ModelID
+* [XLSX](https://github.com/ASPRSorg/LAS/wiki/attachments/System_ID_codes_master.xlsx) (note that there's two tabs)
+* CSV: [PlatformID](https://github.com/ASPRSorg/LAS/wiki/attachments/platforms.csv) | [ModelID](https://github.com/ASPRSorg/LAS/wiki/attachments/models.csv)
