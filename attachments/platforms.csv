@@ -1,8 +1,8 @@
 Platform,Type,Code
 Crewed Fixed-Wing,Airborne,A
 Crewed Helicopter / Rotary,Airborne,R
-UAS / UAV / Drone – Copter,Airborne,U
-UAS / UAV / Drone – Fixed-Wing,Airborne,D
+UAS / UAV / Drone - Copter,Airborne,U
+UAS / UAV / Drone - Fixed-Wing,Airborne,D
 Crewed Truck / Van / Vehicle,Mobile,M
 Crewed Watercraft,Mobile,W
 Remote Watercraft,Mobile,B
