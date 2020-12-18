@@ -194,6 +194,11 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 |                     |                                   |      |
 |                     | Generic Optech                    | O000 |
 |                     |                                   |      |
+| Harris Corporation  | GML1                              | HG01 |
+|                     | GML2                              | HG02 |
+|                     |                                   |      |
+| Fugro               | RAMMS                             | FR01 |
+|                     |                                   |      |
 | Ultracam            | Eagle                             | UE10 |
 |                     | Eagle Mark 2                      | UE20 |
 |                     | Eagle Mark 3                      | UE30 |
