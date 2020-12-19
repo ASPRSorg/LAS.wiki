@@ -1,7 +1,3 @@
-# DRAFT!!!!!
-
-(12/15/2020: This document is under construction and should be completed by the end of the week. This tag will be removed when it is complete.)
-
 ## Intro
 
 The LAS 1.0 specification assumed that LAS files are exclusively generated as a result of collection by a hardware sensor. Subsequent versions recognize that files often result from extraction, merging, or modifying existing data files.
@@ -23,7 +19,7 @@ This wiki proposes a standardized encoding method of most known sensor models an
 * The first character of each code describes the [collection platform](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#platform-prefix-table), such as a fixed-wing aircraft or tripod setup.
 * The other four characters of each code match a [specific sensor model](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#system-code-table). If the specific model is not available, then the most specific applicable generic code may be used.
 
-In this way the SystemID of a LAS file can succinctly encode up to five different sensors with their collection platform.
+In this way the SystemID of a LAS file can succinctly encode up to five different sensors with their collection platform. Note that it is okay to encode the same SystemID for a given project for the sake of consistency, even if the LAS file doesn't actually contain data from those particular sensors.
 
 For more information about the approach, review the discussion in [Issue 54](https://github.com/ASPRSorg/LAS/issues/54).
 
@@ -32,6 +28,8 @@ For more information about the approach, review the discussion in [Issue 54](htt
 This table presents the meaning of the first character of each five-character SystemID code. For example, the code "RRX1L" would designate a Riegl VUX-1LR mounted in a helicopter, while the nearly-identical code "URX1L" would designate a Riegl VUX-1LR mounted on a UAS quadcopter. In this way the same sensor model can be encoded based on the context of its use, which can have a significant impact on the interpretation of its data.
 
 New codes can be added at any time by contacting the LAS Working Group at las@asprs.org or by creating a new [Issue](https://github.com/ASPRSorg/LAS/issues).
+
+This table is [also available as a download](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#downloads) below.
 
 <!-- Editor's note: Edits should be made in the original Excel file, which is designed to highlight and therefore prevent duplicates. See the Wiki Editor Tips for how to upload a new XLSX file. Then, I find it easiest to copy tables from excel and paste into https://tableconvert.com for converting to Markdown. This table has to be HTML formatting for nice spanning columns, but the next table supports Markdown formatting, which is easier. -->
 
@@ -97,6 +95,14 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 ## System Code Table
 
 <!-- Editor's note: see previous note for advice on editing this table -->
+
+This table provides a four-character code for most known sensor models used to produce point cloud data. When combined with the 1-character prefix code for platform, a five-character code can be produced to represent the sensors and modalities used to produce the point cloud data.
+
+Note that although it is preferred that codes be contributed for every sensor, this may not always be practical. In such a case, the most precise applicable generic code possible should be used.
+
+New codes can be added at any time by contacting the LAS Working Group at las@asprs.org or by creating a new [Issue](https://github.com/ASPRSorg/LAS/issues). Manufacturers are strongly encouraged to contribute codes upon release of new systems.
+
+This table is [also available as a download](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#downloads) below.
 
 
 | Brand               | Model                             | Code |
@@ -283,7 +289,42 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 
 ## Examples
 
+The following are some example SystemID values with corresponding LAS files to show how it might be used.
 
+### One Sensor
+
+Riegl VZ-1000 set up on a tripod
+`TRTA0`
+[(Example LAS)](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor.las)
+
+Teledyne-Optech branded sensor mounted on a truck
+`MO000`
+[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
+
+Generic time-of-flight lidar scanner set up on a tripod
+`T000L`
+[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
+
+### Two Sensors
+Riegl VQ-1560ii lidar system mounted in a fixed-wing aircraft
+Leica TerrainMapper combination system mounted in a fixed-wing aircraft
+`AR15J ALTM1`
+[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor.las)
+
+Two Riegl VUX-240 lidar systems, one mounted in a helicopter and one mounted in a fixed-wing aircraft
+`RRX2H ARX2H`
+[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor_multimode.las)
+
+### Other Examples
+
+Five sensors contributing to a single project (the maximum supported):
+1. Riegl VUX-240 lidar system mounted in a helicopter
+2. Leica TerrainMapper combination system mounted in a fixed-wing aircraft
+3. Harris Corporation GML2 Geiger system mounted in a fixed-wing aircraft
+4. DJI Zenmuse X5 camera (photo-derived point cloud) mounted on a quadcopter
+5. Norbit iWBMS STX Multibeam system mounted in a boat
+`RRX2H ALTM1 AHG02 UDX50 WMB01`
+[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/5sensor.las)
 
 ## Downloads
 
