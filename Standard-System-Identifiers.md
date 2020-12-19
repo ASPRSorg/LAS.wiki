@@ -311,8 +311,7 @@ Generic time-of-flight lidar scanner set up on a tripod
 * [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
 
 ### Two Sensors
-Riegl VQ-1560ii lidar system mounted in a fixed-wing aircraft
-Leica TerrainMapper combination system mounted in a fixed-wing aircraft
+Riegl VQ-1560ii lidar system mounted in a fixed-wing aircraft & Leica TerrainMapper combination system mounted in a fixed-wing aircraft
 
 * SystemID: `AR15J ALTM1`
 * [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor.las)
