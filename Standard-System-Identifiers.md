@@ -21,6 +21,8 @@ This wiki proposes a standardized encoding method of most known sensor models an
 
 In this way the SystemID of a LAS file can succinctly encode up to five different sensors with their collection platform. Note that it is okay to encode the same SystemID for a given project for the sake of consistency, even if the LAS file doesn't actually contain data from those particular sensors.
 
+[Examples](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#examples) are provided below.
+
 For more information about the approach, review the discussion in [Issue 54](https://github.com/ASPRSorg/LAS/issues/54).
 
 ## Platform Prefix Table
@@ -294,26 +296,31 @@ The following are some example SystemID values with corresponding LAS files to s
 ### One Sensor
 
 Riegl VZ-1000 set up on a tripod
-`TRTA0`
-[(Example LAS)](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor.las)
+
+* SystemID: `TRTA0`
+* [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor.las)
 
 Teledyne-Optech branded sensor mounted on a truck
-`MO000`
-[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
+
+* SystemID: `MO000`
+* [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
 
 Generic time-of-flight lidar scanner set up on a tripod
-`T000L`
-[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
+
+* SystemID: `T000L`
+* [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/1sensor_generic.las)
 
 ### Two Sensors
 Riegl VQ-1560ii lidar system mounted in a fixed-wing aircraft
 Leica TerrainMapper combination system mounted in a fixed-wing aircraft
-`AR15J ALTM1`
-[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor.las)
+
+* SystemID: `AR15J ALTM1`
+* [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor.las)
 
 Two Riegl VUX-240 lidar systems, one mounted in a helicopter and one mounted in a fixed-wing aircraft
-`RRX2H ARX2H`
-[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor_multimode.las)
+
+* SystemID: `RRX2H ARX2H`
+* [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/2sensor_multimode.las)
 
 ### Other Examples
 
@@ -323,8 +330,9 @@ Five sensors contributing to a single project (the maximum supported):
 3. Harris Corporation GML2 Geiger system mounted in a fixed-wing aircraft
 4. DJI Zenmuse X5 camera (photo-derived point cloud) mounted on a quadcopter
 5. Norbit iWBMS STX Multibeam system mounted in a boat
-`RRX2H ALTM1 AHG02 UDX50 WMB01`
-[Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/5sensor.las)
+
+* SystemID: `RRX2H ALTM1 AHG02 UDX50 WMB01`
+* [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/5sensor.las)
 
 ## Downloads
 
