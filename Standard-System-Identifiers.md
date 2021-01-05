@@ -184,7 +184,6 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | Generic Leica                     | L000 |
 |                       |                                   |      |
 | L3Harris Technologies | L3Harris Geiger-mode LiDAR        | HG01 |
-|                       | GML2                              | HG02 |
 |                       |                                   |      |
 | Fugro                 | RAMMS                             | FR01 |
 |                       |                                   |      |
