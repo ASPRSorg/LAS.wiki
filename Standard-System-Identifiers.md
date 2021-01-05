@@ -7,7 +7,7 @@ The LAS 1.4 specification provides generalized guidance of utilizing the System 
 However, for a user desiring to encode the sensor model(s) used to collect a dataset, the specification is intentionally vague on multiple topics:
 
 1. Spelling and punctuation of sensor model is open-ended and will result in differences between vendors, even for an identical sensor model.
-2. It is unclear can how to encode the SystemID for a LAS composed of data from multiple sensors.
+2. It is unclear how to encode the SystemID for a LAS composed of data from multiple sensors.
 3. As many as four or five different sensor models could contribute to a single LAS file in overlapping areas, while the SystemID is constrained to only 32 characters. Full-text model descriptions would not be possible in such a case.
 
 Thus, an abbreviated encoding method appears to be necessary.
