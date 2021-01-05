@@ -107,186 +107,186 @@ New codes can be added at any time by contacting the LAS Working Group at las@as
 This table is [also available as a download](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers#downloads) below.
 
 
-| Brand               | Model                             | Code |
-|---------------------|-----------------------------------|------|
-| Riegl               | VQ\-820\-G                        | R820 |
-|                     | VQ\-880\-G                        | R881 |
-|                     | VQ\-880\-GH                       | R88H |
-|                     | VQ\-880\-G\-II                    | R882 |
-|                     | VQ\-840\-G                        | R840 |
-|                     |                                   |      |
-|                     | VZ\-200                           | RT20 |
-|                     | VZ\-400                           | RT40 |
-|                     | VZ\-400i                          | RT41 |
-|                     | VZ\-1000                          | RTA0 |
-|                     | VZ\-2000                          | RTB0 |
-|                     | VZ\-2000i                         | RTB1 |
-|                     | VZ\-4000                          | RTD0 |
-|                     | VZ\-6000                          | RTF0 |
-|                     |                                   |      |
-|                     | VQ\-1560                          | R156 |
-|                     | VQ\-1560i                         | R15I |
-|                     | VQ\-1560ii                        | R15J |
-|                     | VQ\-1560i\-DW                     | R15D |
-|                     | VQ\-780i                          | R78I |
-|                     | VQ\-780ii                         | R78J |
-|                     | VQ\-480ii                         | R482 |
-|                     | VQ\-580ii                         | R582 |
-|                     |                                   |      |
-|                     | VUX\-240                          | RX2H |
-|                     | VUX\-1UAV                         | RX1U |
-|                     | VUX\-1LR                          | RX1L |
-|                     | VUX\-1HA                          | RX1A |
-|                     | miniVUX\-1UAV                     | RmX1 |
-|                     | miniVUX\-1DL                      | RmX2 |
-|                     |                                   |      |
-|                     | BathyCopter                       | RBC1 |
-|                     |                                   |      |
-|                     | VMX\-2HA                          | RM2A |
-|                     | VMQ\-1HA                          | RMQA |
-|                     |                                   |      |
-|                     | Generic Riegl                     | R000 |
-|                     |                                   |      |
-| Leica               | ALS50                             | LA50 |
-|                     | ALS60                             | LA60 |
-|                     | ALS70                             | LA70 |
-|                     | ALS70 SP1                         | LA71 |
-|                     | ALS70 SP2                         | LA72 |
-|                     | ALS70 SP3                         | LA73 |
-|                     | ALS80                             | LA80 |
-|                     | TerrainMapper                     | LTM1 |
-|                     |                                   |      |
-|                     | Chiroptera                        | LCH1 |
-|                     | Chiroptera 4X                     | LCH2 |
-|                     | HawkEye                           | LHE1 |
-|                     | HawkEye 4X                        | LHE2 |
-|                     |                                   |      |
-|                     | SPL100                            | LSP1 |
-|                     |                                   |      |
-|                     | ScanStation                       | LSS1 |
-|                     | ScanStation 2                     | LSS2 |
-|                     | ScanStation P20                   | LSP2 |
-|                     | ScanStation P30                   | LSP3 |
-|                     | ScanStation P40                   | LSP4 |
-|                     | ScanStation P50                   | LSP5 |
-|                     | BLK360                            | LBK1 |
-|                     | RTC360                            | LRT1 |
-|                     |                                   |      |
-|                     | Pegasus                           | LPG1 |
-|                     | Pegasus Two                       | LPG2 |
-|                     | Pegasus Backpack                  | LPB1 |
-|                     | Pegasus Stream                    | LPS1 |
-|                     |                                   |      |
-|                     | ADS100                            | LAD1 |
-|                     | DMCIII                            | LDM3 |
-|                     | RCD30                             | LRC3 |
-|                     |                                   |      |
-|                     | Generic Leica                     | L000 |
-|                     |                                   |      |
-| Harris Corporation  | GML1                              | HG01 |
-|                     | GML2                              | HG02 |
-|                     |                                   |      |
-| Fugro               | RAMMS                             | FR01 |
-|                     |                                   |      |
-| Teledyne Optech     | Orion C                           | OOC1 |
-|                     | Orion M                           | OOM1 |
-|                     | Orion H                           | OOH1 |
-|                     | Galaxy                            | OGL1 |
-|                     | Eclipse                           | OEC1 |
-|                     |                                   |      |
-|                     | Titan                             | OTT1 |
-|                     |                                   |      |
-|                     | Pegasus HA500                     | OPA5 |
-|                     | Pegasus HD500                     | OPD5 |
-|                     |                                   |      |
-|                     | CZMIL                             | OCZ1 |
-|                     | CZMIL Nova                        | OCZ2 |
-|                     |                                   |      |
-|                     | CS\-6500                          | OC65 |
-|                     | CS\-10000                         | OCA0 |
-|                     |                                   |      |
-|                     | Generic Optech                    | O000 |
-|                     |                                   |      |
-| Ultracam            | Eagle                             | UE10 |
-|                     | Eagle Mark 2                      | UE20 |
-|                     | Eagle Mark 3                      | UE30 |
-|                     | Falcon                            | UF10 |
-|                     | Falcon Mark 2                     | UF20 |
-|                     | Osprey                            | UO10 |
-|                     | Osprey Mark 2                     | UO20 |
-|                     | Osprey Mark 3                     | UO30 |
-|                     | Osprey Mark 3 Premium             | UO31 |
-|                     | Condor                            | UC10 |
-|                     |                                   |      |
-|                     | Generic Ultracam                  | U000 |
-|                     |                                   |      |
-| Velodyne            | Puck VLP\-16                      | VP01 |
-|                     | Puck Hi\-Res                      | VPH1 |
-|                     | Puck LITE                         | VPL1 |
-|                     | Ultra Puck                        | VUP1 |
-|                     |                                   |      |
-|                     | Generic Velodyne                  | V000 |
-|                     |                                   |      |
-| Sony RGB            | Alpha a7                          | SA70 |
-|                     | Alpha a7ii                        | SA72 |
-|                     | Alpha a7iii                       | SA73 |
-|                     | A7r                               | SA7R |
-|                     |                                   |      |
-|                     | Generic Sony                      | S000 |
-|                     |                                   |      |
-| DJI                 | Zenmuse Z3                        | DZ30 |
-|                     | Zenmuse X5                        | DX50 |
-|                     | Zenmuse X5R                       | DX51 |
-|                     | Zenmuse Z30                       | DZ31 |
-|                     | Zenmuse X4S                       | DX40 |
-|                     | Zenmuse X5S                       | DZ52 |
-|                     | Zenmuse X7                        | DX70 |
-|                     | Zenmuse XT \(thermal\)            | DXT1 |
-|                     | Zenmuse XT2 \(thermal\)           | DXT2 |
-|                     |                                   |      |
-|                     | Generic DJI                       | D000 |
-|                     |                                   |      |
-| MicaSense Multispec | Altum                             | MA10 |
-|                     | RedEdge                           | MR20 |
-|                     | RedEdge\-MX                       | MR30 |
-|                     | RedEdge Dual Camera               | MR40 |
-|                     |                                   |      |
-|                     | Generic MicaSense                 | M000 |
-|                     |                                   |      |
-| Parrot Multispec    | Sequoia                           | PS10 |
-|                     | Sequoia\+                         | PS20 |
-|                     |                                   |      |
-|                     | Generic Parrot                    | P000 |
-|                     |                                   |      |
-| BaySpec             | OCI\-F Hyperspec                  | BS10 |
-|                     | GoldenEye Snapshot Hyperspec      | BS20 |
-|                     | OCI\-M\+ Hyperspec                | BS30 |
-|                     | OCI UAV Hyperspec                 | BS40 |
-|                     | OCI\-OEM Ultra\-compact Hyperspec | BS50 |
-|                     | OCI\-D Hyperspec                  | BS60 |
-|                     |                                   |      |
-|                     | Generic Bayspec                   | BS00 |
-|                     |                                   |      |
-| Headwall            | Micro\-Hyperspec                  | HM10 |
-|                     | Nano\-Hyperspec                   | HN10 |
-|                     | Co\-Aligned VNIR\-SWIR Hyperspec  | HC10 |
-|                     |                                   |      |
-|                     | Generic Headwall                  | H000 |
-|                     |                                   |      |
-| Norbit              | iWBMS STX Multibeam               | MB01 |
-| Teledyne Reson      | SeaBat T20\-P Multibeam           | MB02 |
-| Ross Laboratories   | 875\-X Sonar Sweep System         | SR01 |
-|                     |                                   |      |
-| Pure Generic        | Any TOF lidar                     | 000L |
-|                     | Any phased lidar                  | 000F |
-|                     | Any photon counting lidar         | 000P |
-|                     | Any 3\-band camera                | 000C |
-|                     | Any multiband camera              | 000D |
-|                     | Any multibeam sonar               | MB00 |
-|                     | Any singlebeam sonar              | SB00 |
-|                     |                                   |      |
-|                     |                                   |      |
-|                     | Unknown                           | 0000 |
+| Brand                 | Model                             | Code |
+|-----------------------|-----------------------------------|------|
+| Riegl                 | VQ\-820\-G                        | R820 |
+|                       | VQ\-880\-G                        | R881 |
+|                       | VQ\-880\-GH                       | R88H |
+|                       | VQ\-880\-G\-II                    | R882 |
+|                       | VQ\-840\-G                        | R840 |
+|                       |                                   |      |
+|                       | VZ\-200                           | RT20 |
+|                       | VZ\-400                           | RT40 |
+|                       | VZ\-400i                          | RT41 |
+|                       | VZ\-1000                          | RTA0 |
+|                       | VZ\-2000                          | RTB0 |
+|                       | VZ\-2000i                         | RTB1 |
+|                       | VZ\-4000                          | RTD0 |
+|                       | VZ\-6000                          | RTF0 |
+|                       |                                   |      |
+|                       | VQ\-1560                          | R156 |
+|                       | VQ\-1560i                         | R15I |
+|                       | VQ\-1560ii                        | R15J |
+|                       | VQ\-1560i\-DW                     | R15D |
+|                       | VQ\-780i                          | R78I |
+|                       | VQ\-780ii                         | R78J |
+|                       | VQ\-480ii                         | R482 |
+|                       | VQ\-580ii                         | R582 |
+|                       |                                   |      |
+|                       | VUX\-240                          | RX2H |
+|                       | VUX\-1UAV                         | RX1U |
+|                       | VUX\-1LR                          | RX1L |
+|                       | VUX\-1HA                          | RX1A |
+|                       | miniVUX\-1UAV                     | RmX1 |
+|                       | miniVUX\-1DL                      | RmX2 |
+|                       |                                   |      |
+|                       | BathyCopter                       | RBC1 |
+|                       |                                   |      |
+|                       | VMX\-2HA                          | RM2A |
+|                       | VMQ\-1HA                          | RMQA |
+|                       |                                   |      |
+|                       | Generic Riegl                     | R000 |
+|                       |                                   |      |
+| Leica                 | ALS50                             | LA50 |
+|                       | ALS60                             | LA60 |
+|                       | ALS70                             | LA70 |
+|                       | ALS70 SP1                         | LA71 |
+|                       | ALS70 SP2                         | LA72 |
+|                       | ALS70 SP3                         | LA73 |
+|                       | ALS80                             | LA80 |
+|                       | TerrainMapper                     | LTM1 |
+|                       |                                   |      |
+|                       | Chiroptera                        | LCH1 |
+|                       | Chiroptera 4X                     | LCH2 |
+|                       | HawkEye                           | LHE1 |
+|                       | HawkEye 4X                        | LHE2 |
+|                       |                                   |      |
+|                       | SPL100                            | LSP1 |
+|                       |                                   |      |
+|                       | ScanStation                       | LSS1 |
+|                       | ScanStation 2                     | LSS2 |
+|                       | ScanStation P20                   | LSP2 |
+|                       | ScanStation P30                   | LSP3 |
+|                       | ScanStation P40                   | LSP4 |
+|                       | ScanStation P50                   | LSP5 |
+|                       | BLK360                            | LBK1 |
+|                       | RTC360                            | LRT1 |
+|                       |                                   |      |
+|                       | Pegasus                           | LPG1 |
+|                       | Pegasus Two                       | LPG2 |
+|                       | Pegasus Backpack                  | LPB1 |
+|                       | Pegasus Stream                    | LPS1 |
+|                       |                                   |      |
+|                       | ADS100                            | LAD1 |
+|                       | DMCIII                            | LDM3 |
+|                       | RCD30                             | LRC3 |
+|                       |                                   |      |
+|                       | Generic Leica                     | L000 |
+|                       |                                   |      |
+| L3Harris Technologies | L3Harris Geiger-mode LiDAR        | HG01 |
+|                       | GML2                              | HG02 |
+|                       |                                   |      |
+| Fugro                 | RAMMS                             | FR01 |
+|                       |                                   |      |
+| Teledyne Optech       | Orion C                           | OOC1 |
+|                       | Orion M                           | OOM1 |
+|                       | Orion H                           | OOH1 |
+|                       | Galaxy                            | OGL1 |
+|                       | Eclipse                           | OEC1 |
+|                       |                                   |      |
+|                       | Titan                             | OTT1 |
+|                       |                                   |      |
+|                       | Pegasus HA500                     | OPA5 |
+|                       | Pegasus HD500                     | OPD5 |
+|                       |                                   |      |
+|                       | CZMIL                             | OCZ1 |
+|                       | CZMIL Nova                        | OCZ2 |
+|                       |                                   |      |
+|                       | CS\-6500                          | OC65 |
+|                       | CS\-10000                         | OCA0 |
+|                       |                                   |      |
+|                       | Generic Optech                    | O000 |
+|                       |                                   |      |
+| Ultracam              | Eagle                             | UE10 |
+|                       | Eagle Mark 2                      | UE20 |
+|                       | Eagle Mark 3                      | UE30 |
+|                       | Falcon                            | UF10 |
+|                       | Falcon Mark 2                     | UF20 |
+|                       | Osprey                            | UO10 |
+|                       | Osprey Mark 2                     | UO20 |
+|                       | Osprey Mark 3                     | UO30 |
+|                       | Osprey Mark 3 Premium             | UO31 |
+|                       | Condor                            | UC10 |
+|                       |                                   |      |
+|                       | Generic Ultracam                  | U000 |
+|                       |                                   |      |
+| Velodyne              | Puck VLP\-16                      | VP01 |
+|                       | Puck Hi\-Res                      | VPH1 |
+|                       | Puck LITE                         | VPL1 |
+|                       | Ultra Puck                        | VUP1 |
+|                       |                                   |      |
+|                       | Generic Velodyne                  | V000 |
+|                       |                                   |      |
+| Sony RGB              | Alpha a7                          | SA70 |
+|                       | Alpha a7ii                        | SA72 |
+|                       | Alpha a7iii                       | SA73 |
+|                       | A7r                               | SA7R |
+|                       |                                   |      |
+|                       | Generic Sony                      | S000 |
+|                       |                                   |      |
+| DJI                   | Zenmuse Z3                        | DZ30 |
+|                       | Zenmuse X5                        | DX50 |
+|                       | Zenmuse X5R                       | DX51 |
+|                       | Zenmuse Z30                       | DZ31 |
+|                       | Zenmuse X4S                       | DX40 |
+|                       | Zenmuse X5S                       | DZ52 |
+|                       | Zenmuse X7                        | DX70 |
+|                       | Zenmuse XT \(thermal\)            | DXT1 |
+|                       | Zenmuse XT2 \(thermal\)           | DXT2 |
+|                       |                                   |      |
+|                       | Generic DJI                       | D000 |
+|                       |                                   |      |
+| MicaSense Multispec   | Altum                             | MA10 |
+|                       | RedEdge                           | MR20 |
+|                       | RedEdge\-MX                       | MR30 |
+|                       | RedEdge Dual Camera               | MR40 |
+|                       |                                   |      |
+|                       | Generic MicaSense                 | M000 |
+|                       |                                   |      |
+| Parrot Multispec      | Sequoia                           | PS10 |
+|                       | Sequoia\+                         | PS20 |
+|                       |                                   |      |
+|                       | Generic Parrot                    | P000 |
+|                       |                                   |      |
+| BaySpec               | OCI\-F Hyperspec                  | BS10 |
+|                       | GoldenEye Snapshot Hyperspec      | BS20 |
+|                       | OCI\-M\+ Hyperspec                | BS30 |
+|                       | OCI UAV Hyperspec                 | BS40 |
+|                       | OCI\-OEM Ultra\-compact Hyperspec | BS50 |
+|                       | OCI\-D Hyperspec                  | BS60 |
+|                       |                                   |      |
+|                       | Generic Bayspec                   | BS00 |
+|                       |                                   |      |
+| Headwall              | Micro\-Hyperspec                  | HM10 |
+|                       | Nano\-Hyperspec                   | HN10 |
+|                       | Co\-Aligned VNIR\-SWIR Hyperspec  | HC10 |
+|                       |                                   |      |
+|                       | Generic Headwall                  | H000 |
+|                       |                                   |      |
+| Norbit                | iWBMS STX Multibeam               | MB01 |
+| Teledyne Reson        | SeaBat T20\-P Multibeam           | MB02 |
+| Ross Laboratories     | 875\-X Sonar Sweep System         | SR01 |
+|                       |                                   |      |
+| Pure Generic          | Any TOF lidar                     | 000L |
+|                       | Any phased lidar                  | 000F |
+|                       | Any photon counting lidar         | 000P |
+|                       | Any 3\-band camera                | 000C |
+|                       | Any multiband camera              | 000D |
+|                       | Any multibeam sonar               | MB00 |
+|                       | Any singlebeam sonar              | SB00 |
+|                       |                                   |      |
+|                       |                                   |      |
+|                       | Unknown                           | 0000 |
 
 
 ## Examples
@@ -326,11 +326,11 @@ Two Riegl VUX-240 lidar systems, one mounted in a helicopter and one mounted in 
 Five sensors contributing to a single project (the maximum supported):
 1. Riegl VUX-240 lidar system mounted in a helicopter
 2. Leica TerrainMapper combination system mounted in a fixed-wing aircraft
-3. Harris Corporation GML2 Geiger system mounted in a fixed-wing aircraft
+3. L3Harris Technologies Geiger-mode LiDAR system mounted in a fixed-wing aircraft
 4. DJI Zenmuse X5 camera (photo-derived point cloud) mounted on a quadcopter
 5. Norbit iWBMS STX Multibeam system mounted in a boat
 
-* SystemID: `RRX2H ALTM1 AHG02 UDX50 WMB01`
+* SystemID: `RRX2H ALTM1 AHG01 UDX50 WMB01`
 * [Example LAS](https://github.com/ASPRSorg/LAS/wiki/attachments/systemid_examples/5sensor.las)
 
 ## Downloads

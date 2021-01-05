@@ -59,8 +59,7 @@ Leica,ADS100,LAD1
 Leica,DMCIII,LDM3
 Leica,RCD30,LRC3
 Leica,Generic Leica,L000
-Harris Corporation,GML1,HG01
-Harris Corporation,GML2,HG02
+L3Harris Technologies,L3Harris Geiger-mode LiDAR,HG01
 Fugro,RAMMS,FR01
 Teledyne Optech,Orion C,OOC1
 Teledyne Optech,Orion M,OOM1
