@@ -10,8 +10,9 @@ Then, copy tables from Sheets and paste into https://tableconvert.com for conver
 
 | Name                | Email Address                       | Affiliation            | LWG Status               | GitHub User         |
 |---------------------|-------------------------------------|------------------------|--------------------------|---------------------|
-| Evon Silvia         | esilvia@quantumspatial.com          | Quantum Spatial        | Maintainer, LWG Chair    | esilvia             |
+| Current LWG Chair   | las@asprs.org                       | ASPRS                  |                          |                     |
 |                     |                                     |                        |                          |                     |
+| Evon Silvia         | esilvia@quantumspatial.com          | Quantum Spatial        | Maintainer, LWG Chair    | esilvia             |
 | Josh Nimetz         | jnimetz@usgs.gov                    | USGS                   | Member, LD Dir.          | jdnimetz            |
 | Howard Butler       | howard@hobu.co                      | Hobu, PDAL, OGC        | Maintainer               | hobu                |
 | Jason Stoker        | jstoker@usgs.gov                    | USGS                   | Maintainer               | jstoker74           |
