@@ -183,6 +183,13 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       |                                   |      |
 |                       | Generic Leica                     | L000 |
 |                       |                                   |      |
+| Livox                 | Mid-40                            | LX00 |
+|                       | Mid-70                            | LX01 |
+|                       | Mid-100                           | LX02 |
+|                       | Avia                              | LX03 |
+|                       | Horizon                           | LX04 |
+|                       | Tele-15                           | LX05 |
+|                       |                                   |      |
 | L3Harris Technologies | L3Harris Geiger-mode LiDAR        | HG01 |
 |                       |                                   |      |
 | Fugro                 | RAMMS                             | FR01 |
