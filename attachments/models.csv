@@ -59,6 +59,12 @@ Leica,ADS100,LAD1
 Leica,DMCIII,LDM3
 Leica,RCD30,LRC3
 Leica,Generic Leica,L000
+Livox,Mid-40,LX00
+Livox,Mid-70,LX01
+Livox,Mid-100,LX02
+Livox,Avia,LX03
+Livox,Horizon,LX04
+Livox,Tele-15,LX05
 L3Harris Technologies,L3Harris Geiger-mode LiDAR,HG01
 Fugro,RAMMS,FR01
 Teledyne Optech,Orion C,OOC1
