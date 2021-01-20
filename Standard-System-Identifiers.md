@@ -190,6 +190,32 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | Horizon                           | LH00 |
 |                       | Tele-15                           | LT00 |
 |                       |                                   |      |
+| Hesai Technology      | Pandar40M                         | HP00 |
+|                       | Pandar40P                         | HP01 |
+|                       | Pandar64                          | HP02 |
+|                       | PandarQT                          | HP03 |
+|                       | PandarXT                          | HP04 |
+|                       | Pandar128                         | HP05 |
+|                       |                                   |      |
+| SureStar Technology   | R-Fans-32M                        | SR00 |
+|                       | R-Fans-32                         | SR01 |
+|                       | AP-0600                           | SA00 |
+|                       | AP-1000                           | SA01 |
+|                       | AP-3500                           | SA02 |
+|                       | RA-0500                           | SR00 |
+|                       | RA-1000                           | SR01 |
+|                       | RA-1500                           | SR02 |
+|                       |                                   |      |
+| Ouster                | OS0-32                            | OO00 |
+|                       | OS0-64                            | OO01 |
+|                       | OS0-128                           | OO02 |
+|                       | OS1-32                            | OO03 |
+|                       | OS1-64                            | OO04 |
+|                       | OS1-128                           | OO05 |
+|                       | OS2-32                            | OO06 |
+|                       | OS2-64                            | OO07 |
+|                       | OS2-128                           | OO08 |           
+|                       |                                   |      |
 | L3Harris Technologies | L3Harris Geiger-mode LiDAR        | HG01 |
 |                       |                                   |      |
 | Fugro                 | RAMMS                             | FR01 |
