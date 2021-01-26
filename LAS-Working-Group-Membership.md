@@ -35,3 +35,4 @@ Then, copy tables from Sheets and paste into https://tableconvert.com for conver
 | David Stolarz       | dstolarz@att.net                    | ASPRS                  | Member                   | asprsstandardschair |
 | Rupesh Shrestha     | shresthar@ornl.gov                  | Oak Ridge National Lab | Member                   | rupesh2             |
 | Ezra Che            | chee@oregonstate.edu                | Oregon State Univ.     | Member                   | ErzhuoChe           |
+| Carol Lockhart      | carol.lockhart@woolpert.com         | Woolpert               | Member                   | clockhart74         |
