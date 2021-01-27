@@ -65,6 +65,29 @@ Livox,Mid-100,LM02
 Livox,Avia,LA00
 Livox,Horizon,LH00
 Livox,Tele-15,LT00
+Hesai Technology,Pandar40M,LM00
+Hesai Technology,Pandar40P,LM01
+Hesai Technology,Pandar64,LM02
+Hesai Technology,PandarQT,LA00
+Hesai Technology,PandarXT,LH00
+Hesai Technology,Pandar128,LT00
+SureStar Technology,R-Fans-32M,ST00
+SureStar Technology,R-Fans-32,ST01
+SureStar Technology,AP-0600,ST02
+SureStar Technology,AP-1000,ST03
+SureStar Technology,AP-3500,ST04
+SureStar Technology,RA-0500,ST05
+SureStar Technology,RA-1000,ST06
+SureStar Technology,RA-1500,ST07
+Ouster,OS0-32,OU00
+Ouster,OS0-64,OU01
+Ouster,OS0-128,OU02
+Ouster,OS1-32,OU03
+Ouster,OS1-64,OU04
+Ouster,OS1-128,OU05
+Ouster,OS2-32,OU06
+Ouster,OS2-64,OU07
+Ouster,OS2-128,OU08
 L3Harris Technologies,L3Harris Geiger-mode LiDAR,HG01
 Fugro,RAMMS,FR01
 Teledyne Optech,Orion C,OOC1

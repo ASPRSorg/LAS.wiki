@@ -197,24 +197,24 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | PandarXT                          | HP04 |
 |                       | Pandar128                         | HP05 |
 |                       |                                   |      |
-| SureStar Technology   | R-Fans-32M                        | SR00 |
-|                       | R-Fans-32                         | SR01 |
-|                       | AP-0600                           | SA00 |
-|                       | AP-1000                           | SA01 |
-|                       | AP-3500                           | SA02 |
-|                       | RA-0500                           | SR00 |
-|                       | RA-1000                           | SR01 |
-|                       | RA-1500                           | SR02 |
+| SureStar Technology   | R-Fans-32M                        | ST00 |
+|                       | R-Fans-32                         | ST01 |
+|                       | AP-0600                           | ST02 |
+|                       | AP-1000                           | ST03 |
+|                       | AP-3500                           | ST04 |
+|                       | RA-0500                           | ST05 |
+|                       | RA-1000                           | ST06 |
+|                       | RA-1500                           | ST07 |
 |                       |                                   |      |
-| Ouster                | OS0-32                            | OO00 |
-|                       | OS0-64                            | OO01 |
-|                       | OS0-128                           | OO02 |
-|                       | OS1-32                            | OO03 |
-|                       | OS1-64                            | OO04 |
-|                       | OS1-128                           | OO05 |
-|                       | OS2-32                            | OO06 |
-|                       | OS2-64                            | OO07 |
-|                       | OS2-128                           | OO08 |           
+| Ouster                | OS0-32                            | OU00 |
+|                       | OS0-64                            | OU01 |
+|                       | OS0-128                           | OU02 |
+|                       | OS1-32                            | OU03 |
+|                       | OS1-64                            | OU04 |
+|                       | OS1-128                           | OU05 |
+|                       | OS2-32                            | OU06 |
+|                       | OS2-64                            | OU07 |
+|                       | OS2-128                           | OU08 |
 |                       |                                   |      |
 | L3Harris Technologies | L3Harris Geiger-mode LiDAR        | HG01 |
 |                       |                                   |      |
