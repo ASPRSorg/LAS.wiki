@@ -21,7 +21,7 @@ These definitions are currently _**draft**_ and not yet finalized. See [Issue 37
 
 The standard ExtraBytes are defined in the table below. Detailed descriptions are provided in the sections following.
 
-| Attribute                           | Units#           | ID  | Size* | data_type*    | Formal Name*                     | nodata* | min$    | max$   | scale* | offset* | Description^                     |
+| Common Name                         | Units#           | ID  | Size* | data_type*    | Formal Name*                     | nodata* | min$    | max$   | scale* | offset* | Description^                     |
 | ----------------------------------- | ---------------- | --- | ----- | ------------- | -------------------------------- | ------- | ------- | ------ | ------ | ------- | -------------------------------- |
 | [Pulse Width](#pwidth)              | Nanoseconds [ns] | 200 | 2     | 3 (ushort)    | pulse width                      | 0       | 0.1     | 1000.0 | 0.1    | 0       | Full width at half maximum [ns]  |
 | [Height Above Ground](#hgtground)   | Meters [m]       | 201 | 2     | 4 (short)     | height above ground              | 0       | -327.68 | 327.67 | 0.01   | 0       | Vertical point to TIN distance   |
