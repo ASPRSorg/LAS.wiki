@@ -11,6 +11,7 @@ Admin links:
 * [Get Involved!](https://github.com/ASPRSorg/LAS/wiki/Get-Involved)
 * [Current LWG Membership List](https://github.com/ASPRSorg/LAS/wiki/LAS-Working-Group-Membership)
 * [Wiki Editing Tips](https://github.com/ASPRSorg/LAS/wiki/Wiki-Editing-Tips)
+* [How to View Edits](https://github.com/ASPRSorg/LAS/wiki/How-to-View-Edits)
 
 LAS Specification supplemental sections:
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
