@@ -26,8 +26,9 @@ LAS Project ID (raw bits):     [00110011 00100010 00010001 00000000]
                                [10001000 10011001 10101010 10111011 11001100 11011101 11101110 11111111]
 ```
 
-GUID file example: [[/attachments/guid1.bin|GUID1 Example]]
-GUID example LAS: [[/attachments/guid1.las|GUID1 Example LAS]]
+Download samples:
+* Raw: [Example](https://github.com/ASPRSorg/LAS/wiki/attachments/guid1.bin)
+* LAS: [Example](https://github.com/ASPRSorg/LAS/wiki/attachments/guid1.las)
 
 ## ProjectID4 as a String?
 
@@ -42,8 +43,9 @@ LAS Project ID (literal):      1122867 -17493-26231-M y  P r o j 0 1 <-- literal
 
 Note that ASCII values 128 and above, which usually comprise accented letters (e.g., "ü"), do not have a globally standard representation and will vary widely based on your region.
 
-GUID file example: [[/attachments/guid2.bin|GUID2 Example]]
-GUID example LAS: [[/attachments/guid2.las|GUID2 Example LAS]]
+Download samples:
+* Raw: [Example](https://github.com/ASPRSorg/LAS/wiki/attachments/guid2.bin)
+* LAS: [Example](https://github.com/ASPRSorg/LAS/wiki/attachments/guid2.las)
 
 ***
 
