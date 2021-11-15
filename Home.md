@@ -20,5 +20,6 @@ LAS Specification supplemental sections:
 Public registries:
 * (DRAFT)[Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
 * [Standard System Identifiers](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers)
+* (DRAFT)[User-Contributed VLRs](https://github.com/ASPRSorg/LAS/wiki/User-Contributed-VLRs)
 
 The LAS Working Group (las@asprs.org) will add more content to this wiki as it comes.
