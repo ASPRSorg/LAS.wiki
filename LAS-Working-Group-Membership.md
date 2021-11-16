@@ -1,6 +1,6 @@
 Want to join? Sign up [here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)!
 
-Last updated: January 6, 2021
+Last updated: November 16, 2021
 
 <!-- Editor's note:
 Edits should be made in the original Google Sheet: https://docs.google.com/spreadsheets/d/1FzblPs-c0jB90QhY6ORSnZYjq0ED-uUV6-1ijR00Bm8/edit#gid=2120133519
@@ -19,7 +19,7 @@ Then, copy tables from Sheets and paste into https://tableconvert.com for conver
 | Amar Nayegandhi     | anayegandhi@dewberry.com            | Dewberry               | Member                   | anayegandhi         |
 | Christian Sevcik    | csevcik@riegl.com                   | Riegl                  | Member                   | csevcik01           |
 | Mike Umansky        | mumansky@appliedimagery.com         | Applied Imagery        | Member                   | Mike-AI             |
-| Martin Isenburg     | martin.isenburg@gmail.com           | rapidlasso, LAStools   | Member                   | rapidlasso          |
+| Jochen Keil         | jochen.keil@rapidlasso.de           | rapidlasso, LAStools   | Member                   | rapidlasso          |
 | Frank Bryant        | frankbryant@gpinet.com              | GPI Net                | Member                   | FrankBryant         |
 | Lewis Graham        | lgraham@geocue.com                  | GeoCue, AirGon         | Member, Former LWG Chair | lgraham-geocue      |
 | Matt Bethel         | matt.bethel@merrick.com             | Merrick                | Member                   | mattbcolorado       |
