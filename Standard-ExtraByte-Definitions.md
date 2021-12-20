@@ -29,7 +29,7 @@ The standard ExtraBytes are defined in the table below. Detailed descriptions ar
 | [Horizontal Uncertainty](#sigxyz)   | Meters [m]       | 112 | 1     | 1 (uchar)     | sigma xy                         | 255     | 0.0     | 2.54   | 0.01   | 0       | Horiz. coordinate uncertainty    |
 | [Vertical Uncertainty](#sigxyz)     | Meters [m]       | 113 | 1     | 1 (uchar)     | sigma z                          | 255     | 0.0     | 2.54   | 0.01   | 0       | Vert. coordinate uncertainty     |
 | [Bathymetric Flags](#bathflags)     | Bit field        | 104 | 1     | 1 (uchar)     | bathymetric flags                | 0       | n/a     | n/a    | n/a    | n/a     | Bathymetric bit flags            |
-| [Refracted Vector Length](#refdist) | Meters [m]       | 114 | 2     | 3 (ushort)    | refracted range                  | 0       | 0.01    | 655.35 | 0.01   | 0       | Submerged vector length post-ref |
+| [Refracted Range](#refdist)         | Meters [m]       | 114 | 2     | 3 (ushort)    | refracted range                  | 0       | 0.01    | 655.35 | 0.01   | 0       | Submerged vector length post-ref |
 | [Beam ID]()                         | Unit-less        | 1   | 1     | 1 (uchar)     | beam id                          | 255     | 0       | 255    | n/a    | n/a     | Extended channel ID              |
 
 * \# Units are not currently specified in the attribute descriptor and so are
@@ -101,11 +101,11 @@ This attribute is defined in the Topobathy LDP.
 
 <a name="refdist"/>
 
-## Refracted Vector Length
+## Refracted Range
 
-The submerged distance along the range vector from the origin to the measured
-point, defined as the post-refraction
-distance from the point of intersection with the water surface to the measured
+The submerged distance along the slanted range vector from the origin to the measured
+point, defined as the post-refraction distance
+from the point of intersection with the water surface to the measured
 point itself. Useful for depth-based intensity corrections based on attenuation.
 
-Also known as refracted range.
+Also known as refracted vector length.
