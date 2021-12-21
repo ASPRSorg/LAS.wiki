@@ -10,45 +10,54 @@ By not including this registry in the specification itself, we (the LAS Working 
 
 Have a standard ExtraByte you'd like to add? Create an issue on the GitHub interface and we'll talk about it!
 
-<!-- Editor's note:
-     For a better editing experience, copy this table
-     into a text editor like Notepad++ and edit there.
--->
-
 # DRAFT Standard ExtraByte Definitions
 
 These definitions are currently _**draft**_ and not yet finalized. See [Issue 37](https://github.com/ASPRSorg/LAS/issues/37) and [Issue 60](https://github.com/ASPRSorg/LAS/issues/60) to contribute your insight into the discussion.
 
 The standard ExtraBytes are defined in the table below. Detailed descriptions are provided in the sections following.
 
-| Common Name                         | Units#           | ID  | Size* | data_type*    | Formal Name*                     | nodata* | min$    | max$   | scale* | offset* | Description^                     |
-| ----------------------------------- | ---------------- | --- | ----- | ------------- | -------------------------------- | ------- | ------- | ------ | ------ | ------- | -------------------------------- |
-| [Pulse Width](#pwidth)              | Nanoseconds [ns] | 200 | 2     | 3 (ushort)    | pulse width                      | 0       | 0.1     | 1000.0 | 0.1    | 0       | Full width at half maximum [ns]  |
-| [Height Above Ground](#hgtground)   | Meters [m]       | 201 | 2     | 4 (short)     | height above ground              | 0       | -327.68 | 327.67 | 0.01   | 0       | Vertical point to TIN distance   |
-| [Group/Object ID](#grpid)           | Unit-less        | 202 | 8     | 8 (ulonglong) | groupid                          | 0       | n/a     | n/a    | n/a    | n/a     | 64-bit group identifier          |
-| [Horizontal Uncertainty](#sigxyz)   | Meters [m]       | 112 | 1     | 1 (uchar)     | sigma xy                         | 255     | 0.0     | 2.54   | 0.01   | 0       | Horiz. coordinate uncertainty    |
-| [Vertical Uncertainty](#sigxyz)     | Meters [m]       | 113 | 1     | 1 (uchar)     | sigma z                          | 255     | 0.0     | 2.54   | 0.01   | 0       | Vert. coordinate uncertainty     |
-| [Bathymetric Flags](#bathflags)     | Bit field        | 104 | 1     | 1 (uchar)     | bathymetric flags                | 0       | n/a     | n/a    | n/a    | n/a     | Bathymetric bit flags            |
-| [Refracted Range](#refdist)         | Meters [m]       | 114 | 2     | 3 (ushort)    | refracted range                  | 0       | 0.01    | 655.35 | 0.01   | 0       | Submerged vector length post-ref |
-| [Beam ID]()                         | Unit-less        | 1   | 1     | 1 (uchar)     | beam id                          | 255     | 0       | 255    | n/a    | n/a     | Extended channel ID              |
+<!-- Editor's note:
+     For a better editing experience, copy this table
+     into a text editor like Notepad++ and edit there.
+-->
 
-* \# Units are not currently specified in the attribute descriptor and so are
-provided as a suggestion for implementors. They are likely to vary between
-implementations, particularly for geometric units such as meters or feet.
-* \* Field is required to have this value to meet the standard.
-* \^ Field is recommended but is allowed to vary.
-* \$ Min and max values are the theoretical minimums and maximums with the scale
-and offset applied. The ExtraByte VLR of a LAS file should list the actual
-minimum and maximum for that file.
+
+| Common Name                         | ID  | Formal Name (required)           | Size  | data_type       | Preferred Units  | Description                      |
+| ----------------------------------- | --- | -------------------------------- | ----- | --------------- | ---------------- | -------------------------------- |
+| [Echo Width](#pwidth)               | 200 | `echo width`                     | 2     | 3 (ushort)      | Nanoseconds [ns] | Full width at half maximum [ns]  |
+| [Height Above Ground](#hgtground)   | 201 | `height above ground`            | 2     | 4 (short)       | Meters [m]       | Vertical point to TIN distance   |
+| [Group/Object ID](#grpid)           | 202 | `groupid`                        | 8     | 8 (ulonglong)   | Unit-less        | 64-bit group identifier          |
+| [Horizontal Uncertainty](#sigxyz)   | 112 | `sigma xy`                       | 1     | 1 (uchar)       | Meters [m]       | Horiz. coordinate uncertainty    |
+| [Vertical Uncertainty](#sigxyz)     | 113 | `sigma z`                        | 1     | 1 (uchar)       | Meters [m]       | Vert. coordinate uncertainty     |
+| [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | Bit field        | Bathymetric bit flags            |
+| [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | Meters [m]       | Submerged vector length post-ref |
+| [Beam ID](#beamid)                  | 1   | `beam id`                        | 1     | 1 (uchar)       | Unit-less        | Extended channel ID              |
+
+* The ID field has not yet been implemented.
+* The formal name is required and must be encoded exactly as defined, with
+  unused space zero-filled.
+* Size, data type, and units are strongly recommended defaults but
+  not required. Deviations must be done judiciously.
+* Description provided is a suggested default but may vary. Unused space
+  must be zero-filled.
+* Example scale, offset, and nodata values are provided below if applicable.
 
 <a name="pwidth"/>
 
-## Pulse Width
+## Echo Width
 
-The pulse width is defined as full width at half maximum of the received echo
-signal and is measured in nanoseconds (ns). The pulse width can be regarded as a
+The echo width is defined as full width at half maximum of the received echo
+signal and is measured in nanoseconds (ns). The echo width can be regarded as a
 quality indicator of received echo signals. The width of a received echo signal
 depends on the geometry of the hit target.
+
+* Valid range: 0.1 to 1000.0.
+* Preferred units: Nanoseconds [ns]
+* Recommended NODATA: 0 raw, 0.0 scaled
+* Recommended scale: 0.1
+* Recommended offset: 0.0
+* Recommended min/max: true values
+* Alternative name: `pulse width`
 
 <a name="hgtground"/>
 
@@ -63,6 +72,14 @@ such as a water or canopy surface.
 There is a variant of this using 4-byte integers (signed long), but the standard
 version is 2 bytes.
 
+* Valid range: -327.68 to 327.67
+* Preferred units: Meters [m]
+* Recommended NODATA: 32768 raw, 327.68 scaled
+* Recommended scale: 0.01
+* Recommended offset: 0.00
+* Recommended min/max: true values
+* Alternative name: `height above surface`
+
 <a name="grpid"/>
 
 ## Group / Object ID
@@ -70,6 +87,13 @@ version is 2 bytes.
 Provides an identifier for grouping points together as an object or group, such
 as an index value to a shapefile polygon, lookup identifier for an attribute
 table stored externally, or feature identifier for fine-grained segmentation.
+
+* Valid range: 1 to max
+* Preferred units: n/a
+* Recommended NODATA: 0
+* Recommended scale: n/a
+* Recommended offset: n/a
+* Recommended min/max: n/a
 
 <a name="sigxyz"/>
 
@@ -83,7 +107,12 @@ referred to as the accuracy or precision of the point coordinates.
 The XY dimensions have been combined to make the horizontal uncertainty
 independent from the projection.
 
-Units will almost always be meters, but may vary depending on the source data.
+* Valid range: 0.00 to 2.54
+* Preferred units: Meters [m]
+* Recommended NODATA: 255 raw, 2.55 scaled
+* Recommended scale: 0.01
+* Recommended offset: 0.00
+* Recommended min/max: true values
 
 <a name="bathflags"/>
 
@@ -99,6 +128,13 @@ Currently, the other 7 bits are reserved for future use.
 
 This attribute is defined in the Topobathy LDP.
 
+* Valid range: 0 to 1
+* Preferred units: n/a (bit field)
+* Recommended NODATA: 0
+* Recommended scale: n/a
+* Recommended offset: n/a
+* Recommended min/max: n/a
+
 <a name="refdist"/>
 
 ## Refracted Range
@@ -109,3 +145,27 @@ from the point of intersection with the water surface to the measured
 point itself. Useful for depth-based intensity corrections based on attenuation.
 
 Also known as refracted vector length.
+
+* Valid range: 0.01 to 655.35
+* Preferred units: Meters [m]
+* Recommended NODATA: 0 raw, 0.00 scaled
+* Recommended scale: 0.01
+* Recommended offset: 0.00
+* Recommended min/max: true values
+* Alternative names: `refracted vector length`, `refracted depth`
+
+<a name="beamid"/>
+
+## Beam ID
+
+Conceptually identical to the Channel field in PDRF 6-10, but with a larger
+valid range. This field provides a method to uniquely identify the source pulse,
+beam, or pixel of the point.
+
+* Valid range: 1 to max
+* Preferred units: n/a
+* Recommended NODATA: 0
+* Recommended scale: n/a
+* Recommended offset: n/a
+* Recommended min/max: n/a
+* Alternative name: `extended channel`
