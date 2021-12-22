@@ -14,7 +14,10 @@ When interpreting the spatial location of a particular sample in the WDP, one mu
 
 The delta unit vector "<dx, dy, dz>" provides a means to compute the position "P<sub>xyz</sub>" at a certain time "t" in picoseconds. The units of "dz, dy, and dz" should be the same spatial unit as the return's xyz coordinates, per picosecond.
 
-For the sake of minimizing storage space, multiple returns from a given pulse can reference the same WDP. It is also possible to store a separate digitized waveform for each return, either by storing the exact same WDP multiple times or by storing only the section of the digitized waveform that is relevant for the corresponding return.
+## Storage Size
+For the sake of minimizing storage space, multiple returns from a given pulse can reference the same data packet. It is also possible to store a separate digitized waveform for each return, either by storing the exact same WDP multiple times or by storing only the section of the digitized waveform that is relevant for the corresponding return.
+
+Finally, the actual storage size of the waveform data packet in its "Bits Per Sample" can be any number between 2 and 32, so long as the total packet size is rounded up to a full byte. More discussion on this question can be found [here](https://github.com/ASPRSorg/LAS/issues/114).
 
 # Standard Straight-Line Pulses
 The delta vectors of all returns of one pulse remain constant if the laser light travels a straight line, which is a valid assumption for most topographic surveys. This illustration (**Figure 1**) gives a simple example of how three different returns of a laser pulse relate to their digitized waveform:
