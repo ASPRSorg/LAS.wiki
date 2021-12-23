@@ -7,26 +7,45 @@ Table of Contents:
 
 # Introduction
 
-A point has "extra bytes" when the Point Data Record Length in the LAS header is set to a larger value than the minimum required by the Point Data Record Format. LAS 1.4 has introduced a new VLR that describes the meaning of these "extra bytes" with one descriptor per attribute. This structure has contained one Reserved field that had to be set to zero in the past, but as of Revision RXX can be assigned a number enumerated in this registry.
+A point has "extra bytes" when the Point Data Record Length in the LAS header is set to a larger value than the minimum required by the Point Data Record Format. LAS 1.4 has introduced a new VLR that describes the meaning of these "extra bytes" with one descriptor per attribute. 
+<!-- NOT YET TRUE - add after future revision
+This structure has contained one Reserved field that had to be set to zero in the past, but as of Revision RXX can be assigned a number enumerated in this registry. Users are permitted to deviate from this standard; _however_, any ExtraBytes not adhering to this standard must set the ID code to zero.
+-->
 
 Adding Standard ExtraBytes to this registry makes it easier to write, read, and leverage these optional point attributes across different software packages and applications. 
 
-By not including this registry in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes. Users are permitted to deviate from this standard; _however_, any ExtraBytes not adhering to this standard must set the ID code to zero.
-
-Have an ExtraByte you'd like to add? Create an issue on the GitHub interface and we'll talk about it!
+By including this registry in the wiki and not in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes.
 
 ## A quick note about data types
 
 The data types provided for the published standard ExtraBytes were carefully selected
 to minimize storage requirements while also considering the potential valid range of
-values. In many cases the ranges can be adapted by modifying the offset and scale
+values. In many cases the range can be adapted by modifying the offset and scale
 to suit your application, but the need may arise to use a larger data type. In such
 a case this is considered nonstandard, but the same formal name may be used.
 
 It is also worth reiterating that in nearly every case an integer with valid scale and
 offset values will be more suitable than using single- or double-precision float.
-Integers enable exact comparisons of two raw values (such as for NODATA checks) and
+Integers enable exact comparisons of raw values (such as for NODATA checks) and
 require less storage space on disk.
+
+## What makes and ExtraByte "Standard"
+
+During an extended meeting in the summer of 2021, the LWG established the following guidelines for standardizing an ExtraByte:
+
+1. The meaning of the ExtraByte field must be consistent across all usages.
+2. The formal (encoded) name of the ExtraByte field must be consistent, and lowercase names are universally preferred.
+3. An identifier field will be added to the ExtraBytes VLR in a future revision.
+4. The units and data type for an ExtraByte will be considered standard. Deviations are allowed but will be considered non-standard.
+5. Description, scale, offset, and NODATA values will be recommended but not required.
+
+Draft ExtraByte definitions that meet these guidelines can be promoted by the LWG to full Standard ExtraBytes.
+
+## An important caveat
+
+_The existence of this registry does not in any way preclude users from using and defining their own ExtraBytes._
+We do, however, ask that if you name an ExtraByte with the same name as one of the standard ExtraBytes, the
+original and agreed-upon meaning is preserved.
 
 <a name="stdextra"/>
 
