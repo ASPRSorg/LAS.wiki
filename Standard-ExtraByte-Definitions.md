@@ -22,25 +22,33 @@ The standard ExtraBytes are defined in the table below. Detailed descriptions ar
 -->
 
 
-| Common Name                         | ID  | Formal Name (required)           | Size  | data_type       | Preferred Units  | Description                      |
-| ----------------------------------- | --- | -------------------------------- | ----- | --------------- | ---------------- | -------------------------------- |
-| [Echo Width](#pwidth)               | 200 | `echo width`                     | 2     | 3 (ushort)      | Nanoseconds [ns] | Full width at half maximum [ns]  |
-| [Height Above Ground](#hgtground)   | 201 | `height above ground`            | 2     | 4 (short)       | Meters [m]       | Vertical point to TIN distance   |
-| [Group/Object ID](#grpid)           | 202 | `groupid`                        | 8     | 8 (ulonglong)   | Unit-less        | 64-bit group identifier          |
-| [Horizontal Uncertainty](#sigxyz)   | 112 | `sigma xy`                       | 1     | 1 (uchar)       | Meters [m]       | Horiz. coordinate uncertainty    |
-| [Vertical Uncertainty](#sigxyz)     | 113 | `sigma z`                        | 1     | 1 (uchar)       | Meters [m]       | Vert. coordinate uncertainty     |
-| [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | Bit field        | Bathymetric bit flags            |
-| [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | Meters [m]       | Submerged vector length post-ref |
-| [Beam ID](#beamid)                  | 1   | `beam id`                        | 1     | 1 (uchar)       | Unit-less        | Extended channel ID              |
+| Common Name                         | ID  | Formal Name (required)           | Size  | data_type       | Options Bit Field | Description                      |
+| ----------------------------------- | --- | -------------------------------- | ----- | --------------- | ----------------- | -------------------------------- |
+| [Echo Width](#pwidth)               | 200 | `echo width`                     | 2     | 3 (ushort)      | All               | Full width at half maximum [ns]  |
+| [Height Above Ground](#hgtground)   | 201 | `height above ground`            | 2     | 4 (short)       | All               | Vertical point to TIN distance   |
+| [Group/Object ID](#grpid)           | 202 | `groupid`                        | 8     | 8 (ulonglong)   | NODATA            | 64-bit group identifier          |
+| [Horizontal Uncertainty](#sigxyz)   | 112 | `sigma xy`                       | 1     | 1 (uchar)       | All               | Horiz. coordinate uncertainty    |
+| [Vertical Uncertainty](#sigxyz)     | 113 | `sigma z`                        | 1     | 1 (uchar)       | All               | Vert. coordinate uncertainty     |
+| [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | None              | Bathymetric bit flags            |
+| [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | All               | Submerged vector length post-ref |
+| [Beam ID](#beamid)                  | 1   | `beam id`                        | 1     | 1 (uchar)       | NODATA, min, max  | Extended channel ID              |
 
-* The ID field has not yet been implemented.
-* The formal name is required and must be encoded exactly as defined, with
-  unused space zero-filled.
-* Size, data type, and units are strongly recommended defaults but
-  not required. Deviations must be done judiciously.
-* Description provided is a suggested default but may vary. Unused space
-  must be zero-filled.
-* Example scale, offset, and nodata values are provided below if applicable.
+* Click field names to scroll down to field descriptions provided below. Standard units and valid ranges
+  are also provided in these sections.
+* Standard ExtraByte IDs have not yet been implemented and are reserved for future use.
+* The standard formal name must be encoded exactly as defined (in lowercase). Unused space must be zero-filled.
+* Standard size and data type are provided. Deviations are permitted but considered non-standard.
+* Recommended use of the ExtraBytes descriptor VLR `options` bit field is provided.
+  When applicable, minimum and maximum values encoded in the ExtraBytes descriptor VLR should reflect the true
+  minimum and maximum values of the field within the LAS file, after the scale and offset values are applied.
+* The provided description is a suggested default but may vary. Unused space must be zero-filled.
+* Example scale, offset, and NODATA values are provided below if applicable. As a general guideline, the 
+  maximum possible value is a good default NODATA value.
+
+It is worth reiterating that in nearly every case an integer with valid scale and
+offset values will be more suitable than using single- or double-precision float.
+Integers enable exact comparisons of two raw values (such as for NODATA checks) and
+require less storage space on disk.
 
 <a name="pwidth"/>
 
@@ -56,7 +64,6 @@ depends on the geometry of the hit target.
 * Recommended NODATA: 0 raw, 0.0 scaled
 * Recommended scale: 0.1
 * Recommended offset: 0.0
-* Recommended min/max: true values
 * Alternative name: `pulse width`
 
 <a name="hgtground"/>
@@ -77,7 +84,6 @@ version is 2 bytes.
 * Recommended NODATA: 32768 raw, 327.68 scaled
 * Recommended scale: 0.01
 * Recommended offset: 0.00
-* Recommended min/max: true values
 * Alternative name: `height above surface`
 
 <a name="grpid"/>
@@ -88,12 +94,11 @@ Provides an identifier for grouping points together as an object or group, such
 as an index value to a shapefile polygon, lookup identifier for an attribute
 table stored externally, or feature identifier for fine-grained segmentation.
 
-* Valid range: 1 to max
+* Valid range: 1 to max?
 * Preferred units: n/a
-* Recommended NODATA: 0
+* Recommended NODATA: 0??
 * Recommended scale: n/a
 * Recommended offset: n/a
-* Recommended min/max: n/a
 
 <a name="sigxyz"/>
 
@@ -112,7 +117,6 @@ independent from the projection.
 * Recommended NODATA: 255 raw, 2.55 scaled
 * Recommended scale: 0.01
 * Recommended offset: 0.00
-* Recommended min/max: true values
 
 <a name="bathflags"/>
 
@@ -130,10 +134,9 @@ This attribute is defined in the Topobathy LDP.
 
 * Valid range: 0 to 1
 * Preferred units: n/a (bit field)
-* Recommended NODATA: 0
+* Recommended NODATA: n/a
 * Recommended scale: n/a
 * Recommended offset: n/a
-* Recommended min/max: n/a
 
 <a name="refdist"/>
 
@@ -151,7 +154,6 @@ Also known as refracted vector length.
 * Recommended NODATA: 0 raw, 0.00 scaled
 * Recommended scale: 0.01
 * Recommended offset: 0.00
-* Recommended min/max: true values
 * Alternative names: `refracted vector length`, `refracted depth`
 
 <a name="beamid"/>
@@ -167,5 +169,4 @@ beam, or pixel of the point.
 * Recommended NODATA: 255 (max)
 * Recommended scale: n/a
 * Recommended offset: n/a
-* Recommended min/max: n/a
 * Alternative name: `extended channel`
