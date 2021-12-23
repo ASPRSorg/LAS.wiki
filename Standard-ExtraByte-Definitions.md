@@ -1,36 +1,54 @@
-# !!!DRAFT!!!
+Table of Contents:
+* [Introduction](#intro)
+* [Standard ExtraBytes](#stdextra)
+* [DRAFT ExtraBytes](#draftextra)
 
-(Use with caution. This document is still in draft format. Please reference [Issue 37](https://github.com/ASPRSorg/LAS/issues/37) and related for discussion.)
+<a name="intro"/>
+
+# Introduction
 
 A point has "extra bytes" when the Point Data Record Length in the LAS header is set to a larger value than the minimum required by the Point Data Record Format. LAS 1.4 has introduced a new VLR that describes the meaning of these "extra bytes" with one descriptor per attribute. This structure has contained one Reserved field that had to be set to zero in the past, but as of Revision RXX can be assigned a number enumerated in this registry.
 
-Adding Standard ExtraBytes to this registry makes it easier to write, read, and exploit these optional point attributes across different software packages and applications. 
+Adding Standard ExtraBytes to this registry makes it easier to write, read, and leverage these optional point attributes across different software packages and applications. 
 
 By not including this registry in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes. Users are permitted to deviate from this standard; _however_, any ExtraBytes not adhering to this standard must set the ID code to zero.
 
-Have a standard ExtraByte you'd like to add? Create an issue on the GitHub interface and we'll talk about it!
+Have an ExtraByte you'd like to add? Create an issue on the GitHub interface and we'll talk about it!
 
-# DRAFT Standard ExtraByte Definitions
+## A quick note about data types
 
-These definitions are currently _**draft**_ and not yet finalized. See [Issue 37](https://github.com/ASPRSorg/LAS/issues/37) and [Issue 60](https://github.com/ASPRSorg/LAS/issues/60) to contribute your insight into the discussion.
+The data types provided for the published standard ExtraBytes were carefully selected
+to minimize storage requirements while also considering the potential valid range of
+values. In many cases the ranges can be adapted by modifying the offset and scale
+to suit your application, but the need may arise to use a larger data type. In such
+a case this is considered nonstandard, but the same formal name may be used.
 
-The standard ExtraBytes are defined in the table below. Detailed descriptions are provided in the sections following.
+It is also worth reiterating that in nearly every case an integer with valid scale and
+offset values will be more suitable than using single- or double-precision float.
+Integers enable exact comparisons of two raw values (such as for NODATA checks) and
+require less storage space on disk.
+
+<a name="stdextra"/>
+
+# Published Standard ExtraByte Definitions
+
+These ExtraByte definitions have been accepted by the LWG and are considered final. These ExtraBytes should be
+used in the manner intended if present in a LAS file.
+
+Don't see one that fits your use case? Scroll down to the [Drafts section](#draftextra) to see if one has been
+started, or propose a new addition on the [GitHub issues page](https://github.com/ASPRSorg/LAS/issues).
+
+Published standard ExtraBytes are defined in the table below. Detailed descriptions are provided in the subsections following.
 
 <!-- Editor's note:
      For a better editing experience, copy this table
      into a text editor like Notepad++ and edit there.
 -->
 
-
 | Common Name                         | ID  | Formal Name (required)           | Size  | data_type       | Options Bit Field | Description                      |
 | ----------------------------------- | --- | -------------------------------- | ----- | --------------- | ----------------- | -------------------------------- |
 | [Echo Width](#pwidth)               | 200 | `echo width`                     | 2     | 3 (ushort)      | All               | Full width at half maximum [ns]  |
 | [Height Above Ground](#hgtground)   | 201 | `height above ground`            | 2     | 4 (short)       | All               | Vertical point to TIN distance   |
-| [Group/Object ID](#grpid)           | 202 | `groupid`                        | 8     | 8 (ulonglong)   | NODATA            | 64-bit group identifier          |
-| [Horizontal Uncertainty](#sigxyz)   | 112 | `sigma xy`                       | 1     | 1 (uchar)       | All               | Horiz. coordinate uncertainty    |
-| [Vertical Uncertainty](#sigxyz)     | 113 | `sigma z`                        | 1     | 1 (uchar)       | All               | Vert. coordinate uncertainty     |
-| [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | None              | Bathymetric bit flags            |
-| [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | All               | Submerged vector length post-ref |
 | [Beam ID](#beamid)                  | 1   | `beam id`                        | 1     | 1 (uchar)       | NODATA, min, max  | Extended channel ID              |
 
 * Click field names to scroll down to extended field descriptions, including standard units, valid ranges
@@ -44,14 +62,9 @@ The standard ExtraBytes are defined in the table below. Detailed descriptions ar
   minimum and maximum values of the field within the LAS file, after the scale and offset values are applied.
 * The provided description is a suggested default but may vary. Unused space must be zero-filled.
 
-It is worth reiterating that in nearly every case an integer with valid scale and
-offset values will be more suitable than using single- or double-precision float.
-Integers enable exact comparisons of two raw values (such as for NODATA checks) and
-require less storage space on disk.
-
 <a name="pwidth"/>
 
-## Echo Width
+### Echo Width
 
 The echo width is defined as full width at half maximum of the received echo
 signal and is measured in nanoseconds (ns). The echo width can be regarded as a
@@ -67,7 +80,7 @@ depends on the geometry of the hit target.
 
 <a name="hgtground"/>
 
-## Height Above Ground
+### Height Above Ground
 
 Stores the point’s height above a ground surface. Units will often be whatever
 vertical units are relevant to the LAS file, but meters are recommended for
@@ -85,9 +98,46 @@ version is 2 bytes.
 * Recommended offset: 0.00
 * Alternative name: `height above surface`
 
+<a name="beamid"/>
+
+### Beam ID
+
+Conceptually identical to the Channel field in PDRF 6-10, but with a larger
+valid range. This field provides a method to uniquely identify the source pulse,
+beam, or pixel of the point.
+
+* Valid range: 0 to 254
+* Preferred units: n/a
+* Recommended NODATA: 255 (max)
+* Recommended scale: n/a
+* Recommended offset: n/a
+* Alternative name: `extended channel`
+
+<a name="draftextra"/>
+
+# DRAFT ExtraByte Definitions
+
+These definitions are currently _**draft**_ and not yet finalized. Use them with caution, as they'll be subject to change.
+Want one finalized? Come to our next LWG meeting or post an issue on GitHub!
+
+Draft standard ExtraBytes are defined in the table below. Detailed descriptions are provided in the subsections following.
+
+<!-- Editor's note:
+     For a better editing experience, copy this table
+     into a text editor like Notepad++ and edit there.
+-->
+
+| Common Name                         | ID  | Formal Name (required)           | Size  | data_type       | Options Bit Field | Description                      |
+| ----------------------------------- | --- | -------------------------------- | ----- | --------------- | ----------------- | -------------------------------- |
+| [Group/Object ID](#grpid)           | 202 | `groupid`                        | 8     | 8 (ulonglong)   | NODATA            | 64-bit group identifier          |
+| [Horizontal Uncertainty](#sigxyz)   | 112 | `sigma xy`                       | 1     | 1 (uchar)       | All               | Horiz. coordinate uncertainty    |
+| [Vertical Uncertainty](#sigxyz)     | 113 | `sigma z`                        | 1     | 1 (uchar)       | All               | Vert. coordinate uncertainty     |
+| [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | None              | Bathymetric bit flags            |
+| [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | All               | Submerged vector length post-ref |
+
 <a name="grpid"/>
 
-## Group / Object ID
+### Group / Object ID
 
 Provides an identifier for grouping points together as an object or group, such
 as an index value to a shapefile polygon, lookup identifier for an attribute
@@ -101,7 +151,7 @@ table stored externally, or feature identifier for fine-grained segmentation.
 
 <a name="sigxyz"/>
 
-## Horizontal & Vertical Uncertainty
+### Horizontal & Vertical Uncertainty
 
 Provides an alternative means to convey the total propagated uncertainty of a
 point’s coordinates, replacing the now-deprecated “XYZ Coordinate Uncertainty”
@@ -119,7 +169,7 @@ independent from the projection.
 
 <a name="bathflags"/>
 
-## Bathymetric Flags
+### Bathymetric Flags
 
 The bathymetry bit flags are intended as a means of indicating other
 topobathymetric point or processing attributes that have not yet been identified
@@ -139,7 +189,7 @@ This attribute is defined in the Topobathy LDP.
 
 <a name="refdist"/>
 
-## Refracted Range
+### Refracted Range
 
 The submerged distance along the slanted range vector from the origin to the measured
 point, defined as the post-refraction distance
@@ -154,18 +204,3 @@ Also known as refracted vector length.
 * Recommended scale: 0.01
 * Recommended offset: 0.00
 * Alternative names: `refracted vector length`, `refracted depth`
-
-<a name="beamid"/>
-
-## Beam ID
-
-Conceptually identical to the Channel field in PDRF 6-10, but with a larger
-valid range. This field provides a method to uniquely identify the source pulse,
-beam, or pixel of the point.
-
-* Valid range: 0 to 254
-* Preferred units: n/a
-* Recommended NODATA: 255 (max)
-* Recommended scale: n/a
-* Recommended offset: n/a
-* Alternative name: `extended channel`
