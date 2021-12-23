@@ -162,9 +162,9 @@ Conceptually identical to the Channel field in PDRF 6-10, but with a larger
 valid range. This field provides a method to uniquely identify the source pulse,
 beam, or pixel of the point.
 
-* Valid range: 1 to max
+* Valid range: 0 to 254
 * Preferred units: n/a
-* Recommended NODATA: 0
+* Recommended NODATA: 255 (max)
 * Recommended scale: n/a
 * Recommended offset: n/a
 * Recommended min/max: n/a
