@@ -33,8 +33,9 @@ The standard ExtraBytes are defined in the table below. Detailed descriptions ar
 | [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | All               | Submerged vector length post-ref |
 | [Beam ID](#beamid)                  | 1   | `beam id`                        | 1     | 1 (uchar)       | NODATA, min, max  | Extended channel ID              |
 
-* Click field names to scroll down to field descriptions provided below. Standard units and valid ranges
-  are also provided in these sections.
+* Click field names to scroll down to extended field descriptions, including standard units, valid ranges
+  and example scale, offset, and NODATA values. As a general guideline, the maximum possible value is a good
+  default NODATA value, except in the cases when zero has the same meaning as null and is therefore preferable.
 * Standard ExtraByte IDs have not yet been implemented and are reserved for future use.
 * The standard formal name must be encoded exactly as defined (in lowercase). Unused space must be zero-filled.
 * Standard size and data type are provided. Deviations are permitted but considered non-standard.
@@ -42,8 +43,6 @@ The standard ExtraBytes are defined in the table below. Detailed descriptions ar
   When applicable, minimum and maximum values encoded in the ExtraBytes descriptor VLR should reflect the true
   minimum and maximum values of the field within the LAS file, after the scale and offset values are applied.
 * The provided description is a suggested default but may vary. Unused space must be zero-filled.
-* Example scale, offset, and NODATA values are provided below if applicable. As a general guideline, the 
-  maximum possible value is a good default NODATA value.
 
 It is worth reiterating that in nearly every case an integer with valid scale and
 offset values will be more suitable than using single- or double-precision float.
