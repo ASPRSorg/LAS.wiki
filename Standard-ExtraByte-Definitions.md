@@ -1,5 +1,6 @@
 Table of Contents:
 * [Introduction](#intro)
+* [What makes an ExtraByte Standard](#std_defined)
 * [Standard ExtraBytes](#stdextra)
 * [DRAFT ExtraBytes](#draftextra)
 
@@ -16,6 +17,28 @@ Adding Standard ExtraBytes to this registry makes it easier to write, read, and 
 
 By including this registry in the wiki and not in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes.
 
+### An important caveat
+
+_The existence of this registry does not in any way preclude users from using and defining their own ExtraBytes._
+We do, however, ask that if you name an ExtraByte with the same name as one of the standard ExtraBytes, the
+original and agreed-upon meaning is preserved.
+
+<a name="std_defined"/>
+
+# What makes an ExtraByte "Standard"
+
+During an extended meeting in the summer of 2021, the LWG established the following guidelines for standardizing an ExtraByte:
+
+1. The meaning of the ExtraByte field must be consistent across all usages.
+2. The formal (encoded) name of the ExtraByte field must be consistent, and lowercase names are universally preferred.
+3. An identifier field will be added to the ExtraBytes VLR in a future revision.
+4. The units and data type for an ExtraByte will be considered standard. Deviations are allowed but will be considered non-standard. ([see below](#datatypenote))
+5. Description, scale, offset, and NODATA values will be recommended but not required.
+
+Draft ExtraByte definitions that meet these guidelines can be promoted by the LWG to full Standard ExtraBytes.
+
+<a name="datatypenote"/>
+
 ### A note about data types
 
 The data types provided for the published standard ExtraBytes were carefully selected
@@ -28,24 +51,6 @@ It is also worth reiterating that in nearly every case an integer with valid sca
 offset values will be more suitable than using single- or double-precision float.
 Integers enable exact comparisons of raw values (such as for NODATA checks) and
 require less storage space on disk.
-
-## What makes an ExtraByte "Standard"
-
-During an extended meeting in the summer of 2021, the LWG established the following guidelines for standardizing an ExtraByte:
-
-1. The meaning of the ExtraByte field must be consistent across all usages.
-2. The formal (encoded) name of the ExtraByte field must be consistent, and lowercase names are universally preferred.
-3. An identifier field will be added to the ExtraBytes VLR in a future revision.
-4. The units and data type for an ExtraByte will be considered standard. Deviations are allowed but will be considered non-standard.
-5. Description, scale, offset, and NODATA values will be recommended but not required.
-
-Draft ExtraByte definitions that meet these guidelines can be promoted by the LWG to full Standard ExtraBytes.
-
-## An important caveat
-
-_The existence of this registry does not in any way preclude users from using and defining their own ExtraBytes._
-We do, however, ask that if you name an ExtraByte with the same name as one of the standard ExtraBytes, the
-original and agreed-upon meaning is preserved.
 
 <a name="stdextra"/>
 
