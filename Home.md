@@ -18,7 +18,7 @@ LAS Specification supplemental sections:
 * [LAS Project ID Encoding](https://github.com/ASPRSorg/LAS/wiki/LAS-ProjectID-Encoding-and-Representation)
 
 Public registries:
-* (DRAFT)[Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
+* [Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
 * [Standard System Identifiers](https://github.com/ASPRSorg/LAS/wiki/Standard-System-Identifiers)
 * (DRAFT)[User-Contributed VLRs](https://github.com/ASPRSorg/LAS/wiki/User-Contributed-VLRs)
 
