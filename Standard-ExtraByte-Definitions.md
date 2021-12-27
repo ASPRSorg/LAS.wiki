@@ -16,20 +16,20 @@ Adding Standard ExtraBytes to this registry makes it easier to write, read, and 
 
 By including this registry in the wiki and not in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes.
 
-## A quick note about data types
+### A note about data types
 
 The data types provided for the published standard ExtraBytes were carefully selected
 to minimize storage requirements while also considering the potential valid range of
 values. In many cases the range can be adapted by modifying the offset and scale
-to suit your application, but the need may arise to use a larger data type. In such
-a case this is considered nonstandard, but the same formal name may be used.
+to suit your application. If using offset and scale is insufficient to achieve the desired range,
+a larger data type may be used. **This is considered nonstandard**, but the standard formal name may be used.
 
 It is also worth reiterating that in nearly every case an integer with valid scale and
 offset values will be more suitable than using single- or double-precision float.
 Integers enable exact comparisons of raw values (such as for NODATA checks) and
 require less storage space on disk.
 
-## What makes and ExtraByte "Standard"
+## What makes an ExtraByte "Standard"
 
 During an extended meeting in the summer of 2021, the LWG established the following guidelines for standardizing an ExtraByte:
 
