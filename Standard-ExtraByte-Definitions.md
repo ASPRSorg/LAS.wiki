@@ -8,12 +8,12 @@ Table of Contents:
 
 # Introduction
 
-A point has "extra bytes" when the Point Data Record Length in the LAS header is set to a larger value than the minimum required by the Point Data Record Format. LAS 1.4 has introduced a new VLR that describes the meaning of these "extra bytes" with one descriptor per attribute. 
+A point has "extra bytes" when the Point Data Record Length in the LAS header is set to a larger value than the minimum required by the Point Data Record Format. LAS 1.4 introduced a new VLR that describes these "extra bytes" with one descriptor per attribute.
 <!-- NOT YET TRUE - add after future revision
 This structure has contained one Reserved field that had to be set to zero in the past, but as of Revision RXX can be assigned a number enumerated in this registry. Users are permitted to deviate from this standard; _however_, any ExtraBytes not adhering to this standard must set the ID code to zero.
 -->
 
-Adding Standard ExtraBytes to this registry makes it easier to write, read, and leverage these optional point attributes across different software packages and applications. 
+Adding Standard ExtraBytes to this registry makes it easier to create and understand these optional point attributes across different software packages and applications. 
 
 By including this registry in the wiki and not in the specification itself, we (the LAS Working Group) hope to keep this registry flexible and make it easier to add additional attributes.
 
