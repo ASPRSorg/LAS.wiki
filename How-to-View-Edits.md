@@ -1,4 +1,4 @@
-(Significant portions of the text in this post were adapted from a [2021 article by Evon for Lidar Magazine](https://lidarmag.com/2021/05/22/las-exchange-las-working-group-releases-first-public-registry-2/)
+(Significant portions of the text in this post were adapted from a [2021 article by Evon for Lidar Magazine](https://lidarmag.com/2021/05/22/las-exchange-las-working-group-releases-first-public-registry-2/))
 
 The LAS specification’s raw format is a set of text files encoded with mostly Markdown formatting and a sprinkling of LaTeX. By storing the raw format as text instead of binary (such as the Microsoft Word *.docx format) we can leverage the power of Git and GitHub to show line-by-line differences and merge multiple versions together with minimal effort.
 
