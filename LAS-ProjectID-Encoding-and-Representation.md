@@ -18,7 +18,7 @@ It is customary to represent GUIDs as a string in hexadecimal format, with two c
 
 ```
 Standard Hex GUID String:      00112233-4455-6677-8899-AABBCCDDEEFF
-LAS Project ID (raw bytes):    [33 22 11 00][55 44][77 66][88 99 AA BB CC DD EE FF] <-- note BE order of the last section
+LAS Project ID (raw bytes):    [33 22 11 00][55 44][77 66][88 99 AA BB CC DD EE FF]         <-- note BE order of the last section
 LAS Project ID (integers):     [1122867    ][17493][26231][136 153 170 187 204 221 238 255] <-- note LE interpretation of first 3 sections
 LAS Project ID (raw bits):     [00110011 00100010 00010001 00000000]
                                [01010101 01000100]
