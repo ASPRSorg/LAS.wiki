@@ -31,7 +31,7 @@ Then, copy tables from Sheets and paste into https://tableconvert.com for conver
 | Gretchen Imahori    | Gretchen.Imahori@noaa.gov           | NOAA                   | Member                   | gimahori            |
 | Jim Kaufmann        | jkaufmann@usgs.gov                  | USGS                   | Member                   | JEKaufmann          |
 | Colin Cooper        | ccooper@quantumspatial.com          | Quantum Spatial        | Member                   | cacwad              |
-| Nick Kules          | nkules@dewberry.com                 | Dewberry               | Member                   | nkules              |
+| Nick Kules          | nick.kules@tiledb.com               | TileDB                 | Member                   | nkules              |
 | David Stolarz       | dstolarz@att.net                    | ASPRS                  | Member                   | asprsstandardschair |
 | Rupesh Shrestha     | shresthar@ornl.gov                  | Oak Ridge National Lab | Member                   | rupesh2             |
 | Ezra Che            | chee@oregonstate.edu                | Oregon State Univ.     | Member                   | ErzhuoChe           |
