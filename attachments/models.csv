@@ -66,12 +66,12 @@ Livox,Mid-100,LM02
 Livox,Avia,LA00
 Livox,Horizon,LH00
 Livox,Tele-15,LT00
-Hesai Technology,Pandar40M,LM00
-Hesai Technology,Pandar40P,LM01
-Hesai Technology,Pandar64,LM02
-Hesai Technology,PandarQT,LA00
-Hesai Technology,PandarXT,LH00
-Hesai Technology,Pandar128,LT00
+Hesai Technology,Pandar40M,HP00
+Hesai Technology,Pandar40P,HP01
+Hesai Technology,Pandar64,HP02
+Hesai Technology,PandarQT,HP03
+Hesai Technology,PandarXT,HP04
+Hesai Technology,Pandar128,HP05
 SureStar Technology,R-Fans-32M,ST00
 SureStar Technology,R-Fans-32,ST01
 SureStar Technology,AP-0600,ST02
