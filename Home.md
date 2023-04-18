@@ -4,6 +4,7 @@ This wiki will be used to supplement the official specification with explanatory
 
 Non-GitHub LWG Pages:
 * [Official ASPRS LAS Page](https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities)
+* [Official LWG Community Page](https://community.asprs.org/laswg/home)
 * [LAS VLR Key Request Form](https://www.asprs.org/Misc/LAS-Key-Request-Form.html)
 * [LAS VLR Key List](https://www.asprs.org/misc/las-key-list.html)
 
