@@ -158,6 +158,7 @@ Draft standard ExtraBytes are defined in the table below. Detailed descriptions 
 | [Vertical Uncertainty](#sigxyz)     | 113 | `sigma z`                        | 1     | 1 (uchar)       | All               | Vert. coordinate uncertainty     |
 | [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | None              | Bathymetric bit flags            |
 | [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | All               | Submerged vector length post-ref |
+| [Reflectance](#reflectance)         | 100 | `reflectance`                    | 2     | 4 (short)       | All               | Radiometric calibration output   |
 
 <a name="grpid"/>
 
@@ -228,3 +229,29 @@ Also known as refracted vector length.
 * Recommended scale: 0.01
 * Recommended offset: 0.00
 * Alternative names: `refracted vector length`, `refracted depth`
+
+<a name="reflectance"/>
+
+### Reflectance
+
+The Reflectance field stores a value that is computed from the raw waveform or 
+the recorded “intensity” value through some type of radiometric calibration 
+procedure. While the types of corrections that may be applied as part of this 
+process vary, the general goal is to produce an output that is more 
+physically-meaningful (i.e., more closely related to actual surface 
+characteristics) than the unitless, system-specific “intensity” values. If a 
+rigorous radiometric calibration has not been performed, the calculated value 
+may be termed “pseudo-reflectance” or “relative reflectance,” depending on the 
+corrections applied. When a rigorous radiometric calibration is performed, this 
+value may represent “true” surface/seafloor reflectance (i.e., the fraction of 
+incident optical power that is reflected by the surface/seafloor) at the laser 
+wavelength. Because increments of 0.01 dB are deemed sufficient for this 
+attribute the use of a signed short (data type 21) and a scaling factor of 
+0.01 are recommended.
+
+* Valid range: ?
+* Preferred units: Decibels [dB]
+* Recommended NODATA: 65535 raw, 655.35 scaled
+* Recommended scale: 0.01
+* Recommended offset: 0.00
+* Alternative names: `(pseudo-)reflectance`
