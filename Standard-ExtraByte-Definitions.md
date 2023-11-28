@@ -159,6 +159,7 @@ Draft standard ExtraBytes are defined in the table below. Detailed descriptions 
 | [Bathymetric Flags](#bathflags)     | 104 | `bathymetric flags`              | 1     | 1 (uchar)       | None              | Bathymetric bit flags            |
 | [Refracted Range](#refdist)         | 114 | `refracted range`                | 2     | 3 (ushort)      | All               | Submerged vector length post-ref |
 | [Reflectance](#reflectance)         | 100 | `reflectance`                    | 2     | 4 (short)       | All               | Radiometric calibration output   |
+| [Water Column Optical Depth](#optic)| 102 | `water column optical depth`     | 1     | 1 (uchar)       | All               | Water column optical depth       |
 
 <a name="grpid"/>
 
@@ -245,9 +246,7 @@ may be termed “pseudo-reflectance” or “relative reflectance,” depending 
 corrections applied. When a rigorous radiometric calibration is performed, this 
 value may represent “true” surface/seafloor reflectance (i.e., the fraction of 
 incident optical power that is reflected by the surface/seafloor) at the laser 
-wavelength. Because increments of 0.01 dB are deemed sufficient for this 
-attribute the use of a signed short (data type 21) and a scaling factor of 
-0.01 are recommended.
+wavelength.
 
 * Valid range: ?
 * Preferred units: Decibels [dB]
@@ -255,3 +254,21 @@ attribute the use of a signed short (data type 21) and a scaling factor of
 * Recommended scale: 0.01
 * Recommended offset: 0.00
 * Alternative names: `(pseudo-)reflectance`
+
+<a name="optic"/>
+
+### Water Column Optical Depth
+
+Water Column Optical Depth is the dimensionless product of depth and attenuation 
+coefficient (Kd). It is an extremely important parameter in bathymetric lidar 
+processing and analysis, as laser pulse energy decreases exponentially with 
+optical depth. 
+
+Because increments of .25 are deemed sufficient for this attribute 
+the use of an unsigned char (data type 1) and a scaling factor of 0.25 are recommended.
+
+* Valid range: 0.00 to 60.00?
+* Preferred units: Unitless
+* Recommended NODATA: 255 raw, 63.75 scaled
+* Recommended scale: 0.25
+* Recommended offset: 0.00
