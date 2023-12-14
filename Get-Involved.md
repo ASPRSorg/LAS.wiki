@@ -38,6 +38,5 @@ to receive regular updates and an invitation to our regular meetings.
 
 Get a stronger voice and help edit the specification itself by joining the ASPRS
 [LAS Working Group team on GitHub](https://github.com/orgs/ASPRSorg/teams/lwg)! This group has the
-authority to review edits, modify the specification, and vote on revisions.
-
-Request to join by contacting las@asprs.org.
+authority to review edits, directly modify the specification, and approve changes.
+Request to join ASPRSorg by contacting las@asprs.org.
