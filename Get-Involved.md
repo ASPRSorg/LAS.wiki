@@ -1,6 +1,6 @@
-At minimum, you can request to passively receive email updates when new revisions
-are released by [signing up here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2) or
-sending an email to las@asprs.org.
+At minimum, you can passively receive email updates when new revisions
+are released by signing up for the ASPRS Newsletter by contacting office@asprs.org
+or las@asprs.org.
 
 If you'd like to actively contribute or receive more frequent updates, you must
 first [sign up](https://github.com/join) for a GitHub account.
@@ -33,12 +33,11 @@ What merits a new issue? Here are a few examples:
 
 ### Level 3 Involvement - Join
 
-We need you! You can [request to join the ASPRSorg organization](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)
-and participate in any of our projects.
+We need you! You can request to join the [LWG ASPRS Community](https://community.asprs.org/laswg/home)
+to receive regular updates and join our regular meetings.
 
 Get a stronger voice and help edit the specification itself by joining the ASPRS
-LAS Working Group team! This group has the authority to review edits, modify the
-specification, and vote on revisions.
+[LAS Working Group team on GitHub](https://github.com/orgs/ASPRSorg/teams/lwg)! This group has the
+authority to review edits, modify the specification, and vote on revisions.
 
-[Request to join the LWG team](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)
-while you sign up for ASPRSorg, or by contacting any of the ASPRSorg Owners.
+Request to join by contacting las@asprs.org.
