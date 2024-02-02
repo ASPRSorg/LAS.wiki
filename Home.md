@@ -18,6 +18,7 @@ LAS Specification supplemental sections:
 * [External Resources](https://github.com/ASPRSorg/LAS/wiki/External-Resources)
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
 * [LAS Project ID Encoding](https://github.com/ASPRSorg/LAS/wiki/LAS-ProjectID-Encoding-and-Representation)
+* [WKT Definition Guidance](https://github.com/ASPRSorg/LAS/wiki/WKT-Definition-Guidance)
 
 Public registries:
 * [Standard ExtraByte Definitions](https://github.com/ASPRSorg/LAS/wiki/Standard-ExtraByte-Definitions)
