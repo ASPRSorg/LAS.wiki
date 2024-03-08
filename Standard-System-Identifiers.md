@@ -131,6 +131,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | VQ\-1560i\-DW                     | R15D |
 |                       | VQ\-780i                          | R78I |
 |                       | VQ\-780ii                         | R78J |
+|                       | VQ\-780ii\-S                      | R78K |
 |                       | VQ\-480ii                         | R482 |
 |                       | VQ\-580ii                         | R582 |
 |                       |                                   |      |
