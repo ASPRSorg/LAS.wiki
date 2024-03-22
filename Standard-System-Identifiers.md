@@ -114,6 +114,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | VQ\-880\-GH                       | R88H |
 |                       | VQ\-880\-G\-II                    | R882 |
 |                       | VQ\-840\-G                        | R840 |
+|                       | VQ\-860\-G                        | R860 |
 |                       |                                   |      |
 |                       | VZ\-200                           | RT20 |
 |                       | VZ\-400                           | RT40 |
