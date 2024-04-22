@@ -160,6 +160,11 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | ALS70 SP3                         | LA73 |
 |                       | ALS80                             | LA80 |
 |                       | TerrainMapper                     | LTM1 |
+|                       | TerrainMapper-2                   | LTM2 |
+|                       | TerrainMapper-3                   | LTM3 |
+|                       | CityMapper                        | LCM1 |
+|                       | CityMapper-2                      | LCM2 |
+|                       | CityMapper-3                      | LCM3 |
 |                       |                                   |      |
 |                       | Chiroptera                        | LCH1 |
 |                       | Chiroptera 4X                     | LCH2 |
