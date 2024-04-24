@@ -168,8 +168,10 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       |                                   |      |
 |                       | Chiroptera                        | LCH1 |
 |                       | Chiroptera 4X                     | LCH2 |
+|                       | Chiroptera-5                      | LCH3 |
 |                       | HawkEye                           | LHE1 |
 |                       | HawkEye 4X                        | LHE2 |
+|                       | HawkEye-5                         | LHE3 |
 |                       |                                   |      |
 |                       | SPL100                            | LSP1 |
 |                       |                                   |      |
