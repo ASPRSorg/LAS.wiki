@@ -33,7 +33,7 @@ What merits a new issue? Here are a few examples:
 
 ### Level 3 Involvement - Join
 
-We need you! You can request to join the [LWG ASPRS Community](https://community.asprs.org/laswg/home)
+We need you! You can request to join the [LWG ASPRS Community](https://community.asprs.org/wg-las/home)
 to receive regular updates and an invitation to our regular meetings.
 
 Get a stronger voice and help edit the specification itself by joining the ASPRS
