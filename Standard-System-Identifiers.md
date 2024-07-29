@@ -245,6 +245,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       |                                   |      |
 |                       | CZMIL                             | OCZ1 |
 |                       | CZMIL Nova                        | OCZ2 |
+|                       | CZMIL SuperNova                   | OCZ3 |
 |                       |                                   |      |
 |                       | CS\-6500                          | OC65 |
 |                       | CS\-10000                         | OCA0 |
