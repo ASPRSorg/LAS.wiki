@@ -1,5 +1,3 @@
-# >>>>> DRAFT <<<<<
-
 LAS 1.5 allows users of the LAS format to specify a time offset other than 1 billion, which was and is the offset value used by Adjusted Standard GPS Time in LAS versions 1.1 through 1.4.
 
 In order to maximize compatibility between datasets covering similar time periods, the LWG recommends using standardized values incrementing by 250 million. This increment optimizes GPS Time precision to approximately 100 nanoseconds for a given 8 year period.
