@@ -14,4 +14,3 @@ These links should not be construed as endorsements. Rather, they are provided a
 
 Recall that the LWG also maintains Lidar Domain Profiles that can be leveraged in standards across entire domains.
 
-
