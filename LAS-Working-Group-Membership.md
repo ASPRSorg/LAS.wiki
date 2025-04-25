@@ -1,3 +1,7 @@
+LWG membership is now managed on the [LWG ASPRS Community page](https://community.asprs.org/wg-las/home).
+
+---
+
 Want to join? Sign up [here](https://goo.gl/forms/ltoX0XjiQJyy0YxK2)!
 
 Last updated: November 16, 2021
