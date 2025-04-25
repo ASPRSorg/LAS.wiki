@@ -25,7 +25,8 @@ these deprecated VLRs and that the more modern versions of the VLR be used when 
 <a name="lookup-v1"/>
 
 ## Classification Lookup (Deprecated)
-
+| Field                        | Value                                                    |
+|------------------------------|----------------------------------------------------------|
 | User ID                      | LASF_Spec                                                |
 | Record ID                    | 0                                                        |
 | Record Length after Header   | 256 records * 16 bytes per struct = 4,096                |
@@ -51,6 +52,8 @@ used instead.
 
 ## Classification Lookup v2
 
+| Field                        | Value                                                    |
+|------------------------------|----------------------------------------------------------|
 | User ID                      | LASF_Spec                                                |
 | Record ID                    | 8                                                        |
 | Record Length after Header   | 256 records * 192 bytes per struct = 49,152              |
