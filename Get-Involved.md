@@ -3,7 +3,9 @@ are released by signing up for the ASPRS Newsletter by contacting office@asprs.o
 or las@asprs.org.
 
 If you'd like to actively contribute or receive more frequent updates, you must
-first [sign up](https://github.com/join) for a GitHub account.
+first [sign up](https://github.com/join) for a GitHub account, or become a full
+member of ASPRS to participate in the 
+[LWG ASPRS Community Discussions](https://community.asprs.org/wg-las/public-content/digestviewer675).
 
 ### Level 1 Involvement - Watch
 Once you have an account, you can [Watch](https://github.com/ASPRSorg/LAS/subscription)
@@ -17,7 +19,7 @@ Get on the [Issues](https://github.com/ASPRSorg/LAS/issues) page and participate
 in the conversation while letting the LWG do the hard work of making the actual
 edits to the source code. Browse through and comment on existing topics, click
 [Milestones](https://github.com/ASPRSorg/LAS/milestones) to see what changes are
-coming in the next revisions, or create new issues.
+coming in the next revisions, or create your own new issues.
 
 Any contributions are more than welcome! Please check the
 [closed issues](https://github.com/ASPRSorg/LAS/issues?q=is%3Aissue+is%3Aclosed)
