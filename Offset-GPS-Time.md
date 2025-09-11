@@ -14,7 +14,7 @@ precision (~4 MHz) in 2028. (**Figure 1**)
 Given that 2-MHz sensors have been on the market since the early 2020s, it may already be
 technically impossible to differentiate between pulses using Adjusted Standard GPS Time.
 
-Offset GPS Time was introduced in LAS 1.5 (#6) to provide a simple methodology to address this
+Offset GPS Time was introduced in LAS 1.5 ([#6](https://github.com/ASPRSorg/LAS/issues/6)) to provide a simple methodology to address this
 loss of precision over time without breaking compatibility with past versions of LAS, while also
 remaining easy for software vendors to implement.
 
