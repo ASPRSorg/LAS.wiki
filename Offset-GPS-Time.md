@@ -10,7 +10,6 @@ precision (~8 MHz) since 2015, and it will be unable to differentiate past 0.2-m
 precision (~4 MHz) in 2028. (**Figure 1**)
 
 [[/images/Offset_time_illustration.png|Figure 1]]
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/b62cde6b-b0f8-47d8-908c-f5bd19c1d004" />
 
 Given that 2-MHz sensors have been on the market since the early 2020s, it may already be
 technically impossible to differentiate between pulses using Adjusted Standard GPS Time.
