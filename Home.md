@@ -16,6 +16,7 @@ Admin links:
 
 LAS Specification supplemental sections:
 * [External Resources](https://github.com/ASPRSorg/LAS/wiki/External-Resources)
+* [Offset GPS Time](https://github.com/ASPRSorg/LAS/wiki/Offset-GPS-Time)
 * [Waveform Data Explained](https://github.com/ASPRSorg/LAS/wiki/Waveform-Data-Packet-Descriptors-Explained)
 * [LAS Project ID Encoding](https://github.com/ASPRSorg/LAS/wiki/LAS-ProjectID-Encoding-and-Representation)
 * [WKT Definition Guidance](https://github.com/ASPRSorg/LAS/wiki/WKT-Definition-Guidance)
