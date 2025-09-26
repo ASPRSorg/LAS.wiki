@@ -22,8 +22,14 @@ remaining easy for software vendors to implement.
 # Recommended Offset Time Values
 
 The Offset GPS Time encoding provides the flexibility to enable 0.1-microsecond precision (or better)
-for any 8-year period. A table of recommended standard offset values is provided below to
-promote standardization and simplify integration of datasets collected by a variety of vendors.
+for any 8-year period, which would be optimal for a system with a 10MHz or lower pulserate.
+
+In order to maximize compatibility between datasets covering similar time periods, the LWG
+recommends using standardized values incrementing by 250 million. This increment optimizes GPS Time
+precision to approximately 100 nanoseconds (0.1 microseconds) for a given 8 year period.
+
+A table of recommended standard offset values is provided below to promote standardization
+and simplify integration of datasets collected by a variety of vendors.
 
 | Offset Time | Offset Value  | Optimal Year Range | Notes                                |
 | ----------- | ------------- | ------------------ | ------------------------------------ |
@@ -31,6 +37,9 @@ promote standardization and simplify integration of datasets collected by a vari
 |       750   |   750,000,000 | 1999-2008          |                                      |
 |      1000   | 1,000,000,000 | 2007-2015          | Current Adjusted Std GPS Time Offset |
 |      1250   | 1,250,000,000 | 2015-2023          |                                      |
-|      1500   | 1,500,000,000 | 2023-2031          |                                      |
+|      1500   | 1,500,000,000 | 2023-2031          | Current optimal value (2025)         |
 |      1750   | 1,750,000,000 | 2031-2039          |                                      |
 |      2000   | 2,000,000,000 | 2039-2047          |                                      |
+
+Conforming to the values above  is not a requirement for a file to be considered a valid LAS 1.5 file,
+but rather a recommendation.
