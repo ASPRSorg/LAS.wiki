@@ -102,6 +102,9 @@ Ouster,OS2-32,OU06
 Ouster,OS2-64,OU07
 Ouster,OS2-128,OU08
 L3Harris Technologies,L3Harris Geiger-mode LiDAR,HG01
+3DEO,Zion,3DZ1
+3DEO,Wrangell,3DW1
+3DEO,Sequoia,3DS1
 Fugro,RAMMS,FR01
 Teledyne Optech,Orion C,OOC1
 Teledyne Optech,Orion M,OOM1

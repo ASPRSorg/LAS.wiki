@@ -231,6 +231,10 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       |                                   |      |
 | L3Harris Technologies | L3Harris Geiger-mode LiDAR        | HG01 |
 |                       |                                   |      |
+| 3DEO                  | Zion                              | 3DZ1 |
+|                       | Wrangell                          | 3DW1 |
+|                       | Sequoia                           | 3DS1 |
+|                       |                                   |      |
 | Fugro                 | RAMMS                             | FR01 |
 |                       |                                   |      |
 | Teledyne Optech       | Orion C                           | OOC1 |
