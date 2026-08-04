@@ -166,6 +166,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | CityMapper                        | LCM1 |
 |                       | CityMapper-2                      | LCM2 |
 |                       | CityMapper-3                      | LCM3 |
+|                       | CoastalMapper                     | LTH1 |
 |                       |                                   |      |
 |                       | Chiroptera                        | LCH1 |
 |                       | Chiroptera 4X                     | LCH2 |
