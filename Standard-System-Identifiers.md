@@ -140,6 +140,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | VQ\-580ii                         | R582 |
 |                       |                                   |      |
 |                       | VUX\-240                          | RX2H |
+|                       | VUX\-240\-24                      | RX24 |
 |                       | VUX\-1UAV                         | RX1U |
 |                       | VUX\-1LR                          | RX1L |
 |                       | VUX\-1HA                          | RX1A |
