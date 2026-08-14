@@ -243,16 +243,21 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | Orion M                           | OOM1 |
 |                       | Orion H                           | OOH1 |
 |                       | Galaxy                            | OGL1 |
+|                       | Galaxy                            | OGL1 |
+|                       | Galaxy T500                       | OG05 |
+|                       | Galaxy T1000                      | OG10 |
+|                       | Galaxy T2000                      | OG20 |
+|                       | Galaxy Prime                      | OGP1 |
+|                       | Galaxy Edge                       | OGE1 |
+|                       | Galaxy Edge+                      | OGE2 |
 |                       | Eclipse                           | OEC1 |
-|                       |                                   |      |
 |                       | Titan                             | OTT1 |
-|                       |                                   |      |
-|                       | Pegasus HA500                     | OPA5 |
-|                       | Pegasus HD500                     | OPD5 |
-|                       |                                   |      |
 |                       | CZMIL                             | OCZ1 |
 |                       | CZMIL Nova                        | OCZ2 |
 |                       | CZMIL SuperNova                   | OCZ3 |
+|                       |                                   |      |
+|                       | Pegasus HA500                     | OPA5 |
+|                       | Pegasus HD500                     | OPD5 |
 |                       |                                   |      |
 |                       | CS\-6500                          | OC65 |
 |                       | CS\-10000                         | OCA0 |
