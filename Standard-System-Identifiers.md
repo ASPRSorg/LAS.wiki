@@ -131,6 +131,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | VQ\-1560ii\-S                     | R15S |
 |                       | VQ\-1560iii\-S                    | R15K |
 |                       | VQ\-1560i\-DW                     | R15D |
+|                       | VQ\-1060                          | R100 |
 |                       | VQ\-1260                          | R120 |
 |                       | VQ\-1460                          | R140 |
 |                       | VQ\-780i                          | R78I |
@@ -138,12 +139,15 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       | VQ\-780ii\-S                      | R78K |
 |                       | VQ\-480ii                         | R482 |
 |                       | VQ\-580ii                         | R582 |
+|                       | VQ\-580ii\-S                      | R583 |
 |                       |                                   |      |
 |                       | VUX\-240                          | RX2H |
 |                       | VUX\-240\-24                      | RX24 |
+|                       | VUX\-160\-23                      | RX23 |
 |                       | VUX\-1UAV                         | RX1U |
 |                       | VUX\-1LR                          | RX1L |
 |                       | VUX\-1HA                          | RX1A |
+|                       | VUX\-820\-G                       | RX82 |
 |                       | miniVUX\-1UAV                     | RmX1 |
 |                       | miniVUX\-1DL                      | RmX2 |
 |                       |                                   |      |
