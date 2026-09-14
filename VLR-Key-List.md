@@ -100,4 +100,4 @@ ID | Company | Contact | UserID (Key) | Notes
 1304 | Hobu, Inc. | [Howard Butler](howard@hobu.co) | landrush | 20 Feb 2020
 1305 | Hobu, Inc. | [Howard Butler](howard@hobu.co) | entwine | 13 Jul 2021
 1306 | Hobu, Inc. | [Howard Butler](howard@hobu.co) | copc | 29 Oct 2021
-1307 | Candia Systems Ltd | [GeoWren Support](support@geowren.co.uk) | GeoWren | 9 Sep 2026
+1307 | GeoWren | [GeoWren Support](support@geowren.co.uk) | GeoWren | 9 Sep 2026
