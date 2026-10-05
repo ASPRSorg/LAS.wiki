@@ -143,6 +143,7 @@ This table is [also available as a download](https://github.com/ASPRSorg/LAS/wik
 |                       |                                   |      |
 |                       | VUX\-240                          | RX2H |
 |                       | VUX\-240\-24                      | RX24 |
+|                       | VUX\-120\-23                      | RX12 |
 |                       | VUX\-160\-23                      | RX23 |
 |                       | VUX\-1UAV                         | RX1U |
 |                       | VUX\-1LR                          | RX1L |
